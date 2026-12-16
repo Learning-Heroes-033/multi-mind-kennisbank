@@ -428,7 +428,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
 .st-grid .card ul { list-style: none; display: grid; gap: 6px; font-size: 15px; color: var(--muted); }
 .st-grid .card li a { color: var(--accent); }
 .st-grid .card li::before { content: "– "; color: var(--accent); }
-.st-grid .card-extra { grid-column: 1 / -1; background: var(--cream); border-style: dashed; }
+.st-grid .card-extra { grid-column: 1 / -1; background: var(--foam); border: 1.5px dashed #CDB2F2; }
 .st-grid .card-extra ul { grid-template-columns: repeat(2, 1fr); column-gap: 28px; }
 .st-grid .card-extra a { color: var(--accent); font-weight: 600; justify-self: start; }
 @media (max-width: 640px) { .st-grid .card-extra ul { grid-template-columns: 1fr; } }
@@ -504,6 +504,29 @@ footer .mono { font-size: 12px; color: var(--muted); }
 @media (max-width: 640px) { .st-grid { grid-template-columns: 1fr; } }
 @media (max-width: 700px) { .switch a.sw-starter { display: none; } }
 @media (max-width: 860px) { .switch a.sw-road:not([aria-current]) { display: none; } }
+
+/* Labels: kleine eyebrow-teksten boven een titel staan als label, zoals op learningheroes.nl */
+.step .mono, .mw .mono, .ex-links small, .s-overzicht .slide-body h3, .blok h3,
+.phases .level small, .track small, .instr-prep > .mono, .instr-need > .mono, .instr-track > .mono {
+  display: inline-flex; align-items: center; justify-self: start; width: fit-content;
+  padding: 5px 11px; border-radius: 999px; background: var(--foam); color: var(--accent-dark);
+  font-family: var(--f-mono); font-weight: 500; font-size: 11px; letter-spacing: .08em; line-height: 1.2; text-transform: uppercase; opacity: 1;
+}
+.st-label, .art-kicker > .mono, .art-rel > .mono, .instr-kicker > .mono {
+  display: inline-flex; align-items: center; justify-self: start; width: fit-content;
+  padding: 5px 11px; border-radius: 999px; background: rgba(241,225,255,.14); color: var(--foam);
+  font-size: 11px; letter-spacing: .08em; line-height: 1.2; text-transform: uppercase; opacity: 1;
+}
+.instr-kicker > .mono { background: var(--esp); color: var(--foam); }
+
+/* Sporen als tabs: één spoor tegelijk in beeld */
+.tracks { margin-bottom: 0; }
+.track { position: relative; cursor: pointer; background: var(--paper); transition: border-color .2s, box-shadow .2s, transform .15s var(--ease); }
+.track[aria-selected="true"] { border: 2px solid var(--esp); box-shadow: 6px 6px 0 var(--esp); background: var(--paper); }
+.track[aria-selected="false"] { opacity: .78; }
+.track[aria-selected="false"]:hover { opacity: 1; }
+.track-panel { margin-top: 12px; }
+.track-panel[hidden] { display: none; }
 </style>
 </head>
 <body>
@@ -600,10 +623,11 @@ footer .mono { font-size: 12px; color: var(--muted); }
         <h2>Van lege organisatie tot werkende Multi&#8209;Mind.</h2>
         <p>Twee sporen. De systeemarchitect zet alles technisch neer, in Terminal en Claude Code. Martijn en Carolien hebben geen Terminal nodig: zij klikken alleen in GitHub, Claude en ChatGPT.</p>
       </div>
-      <div class="tracks">
-        <a class="track" href="#spoor-architect"><small>Spoor A · 10 stappen</small><b>Systeemarchitect</b><span>GitHub-organisatie, repo, rollen, automatisch mergen, hooks, en Martijn en Carolien uitnodigen. Op een Mac, met Claude Code.</span></a>
-        <a class="track" href="#spoor-gebruikers"><small>Spoor B · 7 stappen</small><b>Martijn en Carolien</b><span>Inloggen, je AI&#x27;s koppelen, kennis ophalen en vastleggen, en de wekelijkse review. Geen Terminal, geen lokale map.</span></a>
+      <div class="tracks" role="tablist" aria-label="Kies je spoor">
+        <a class="track" href="#spoor-architect" role="tab" aria-selected="true" aria-controls="paneel-architect"><small>Spoor A · 10 stappen</small><b>Systeemarchitect</b><span>GitHub-organisatie, repo, rollen, automatisch mergen, hooks, en Martijn en Carolien uitnodigen. Op een Mac, met Claude Code.</span></a>
+        <a class="track" href="#spoor-gebruikers" role="tab" aria-selected="false" aria-controls="paneel-gebruikers"><small>Spoor B · 7 stappen</small><b>Martijn en Carolien</b><span>Inloggen, je AI&#x27;s koppelen, kennis ophalen en vastleggen, en de wekelijkse review. Geen Terminal, geen lokale map.</span></a>
       </div>
+      <div class="track-panel" id="paneel-architect" role="tabpanel">
       <h3 class="track-title" id="spoor-architect">Spoor A · Systeemarchitect</h3>
       <p class="track-note">Voor de GitHub-organisatie <code>Learning-Heroes-033</code>, met de repo <code>multi-mind</code> al aangemaakt. Vervang <code>&lt;login&gt;</code> door GitHub-gebruikersnamen.</p>
       <ol class="lh-steps">
@@ -654,6 +678,8 @@ bash "$KENNIS"/multi-mind/organization-mind/tooling/claude-code/install.sh --roo
 gh api -X PUT orgs/Learning-Heroes-033/teams/eigenaren/memberships/&lt;login&gt; -f role=member</code></pre>
 </div></div></li>
       </ol>
+      </div>
+      <div class="track-panel" id="paneel-gebruikers" role="tabpanel" hidden>
       <h3 class="track-title" id="spoor-gebruikers">Spoor B · Martijn en Carolien</h3>
       <p class="track-note">Voor Martijn en Carolien, de eigenaren. Alleen de essentie, in de browser of de app. Geen Terminal, geen lokale map. Lars zit erbij als systeemarchitect en doet de rest.</p>
       <ol class="lh-steps">
@@ -742,6 +768,7 @@ Begin direct met Fase A en doorloop daarna alle fasen.</code></pre>
           <li class="lh-step lh-step-plain"><div class="lh-step-text"><h3>Kennis vanzelf laten bijhouden</h3><p>Je hoeft niet zelf te onthouden wat belangrijk is. Door de projectinstructie stelt Claude aan het eind van een gesprek zelf een kennisvoorstel voor als er een besluit of les langskwam. Neem dat over in claude.ai/code zoals in stap 5.</p></div></li>
           <li class="lh-step lh-step-plain"><div class="lh-step-text"><h3>Kennisreviews</h3><p>Elke vrijdag een half uur: de eigenaren lopen samen de voorstellen in de inbox door en beslissen wat waar is. Claude verwerkt het, daarna klikt iedereen op Sync. Binnenkort komt hier een overzicht met wat er per review is veranderd.</p></div></li>
       </ol>
+      </div>
     </div>
   </section>
 
@@ -895,6 +922,42 @@ if (/github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) document.q
     document.addEventListener('click', e => { if (!e.target.closest('.pnav')) close(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && list.classList.contains('open')) { close(); btn.focus(); } });
   })();
+</script>
+
+<script>
+/* Sporen als tabs */
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tracks .track'));
+  if (!tabs.length) return;
+  function kies(id, scroll) {
+    tabs.forEach(function (tab) {
+      var aan = tab.getAttribute('href') === '#' + id;
+      tab.setAttribute('aria-selected', aan ? 'true' : 'false');
+      document.getElementById(tab.getAttribute('aria-controls')).hidden = !aan;
+    });
+    if (scroll) document.getElementById(id).scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function (e) {
+      e.preventDefault();
+      var id = tab.getAttribute('href').slice(1);
+      kies(id, false);
+      history.replaceState(null, '', '#' + id);
+    });
+  });
+  function vanHash() {
+    var id = location.hash.slice(1);
+    var el = id && document.getElementById(id);
+    var paneel = el && el.closest('.track-panel');
+    if (paneel) {
+      var tab = document.querySelector('.track[aria-controls="' + paneel.id + '"]');
+      kies(tab.getAttribute('href').slice(1), false);
+      el.scrollIntoView({ block: 'start' });
+    }
+  }
+  window.addEventListener('hashchange', vanHash);
+  vanHash();
+})();
 </script>
 </body>
 </html>
