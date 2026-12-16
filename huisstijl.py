@@ -26,7 +26,8 @@ for p in sys.argv[1:]:
                   ".btn-primary { background: var(--cta); border-color: var(--cta); color: var(--esp); }")
     t = t.replace(".btn-primary:hover { background: var(--accent); border-color: var(--accent); }",
                   ".btn-primary:hover { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }")
-    t = re.sub(r"(--foam:\s*#F1E1FF;)", r"\1\n  --cta: #24D76C;", t, count=1)
+    if "--cta:" not in t:
+        t = re.sub(r"(--foam:\s*#F1E1FF;)", r"\1\n  --cta: #24D76C;", t, count=1)
     pathlib.Path(p).write_text(t)
     print(p, "ok")
 for p in sys.argv[1:]:
