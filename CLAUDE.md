@@ -22,7 +22,7 @@ Een deelbare versie van de research-pagina, voor mensen buiten het team. Zelfde 
 
 ## Publiceren
 
-Gedeeld als claude.ai-artifact (`97a6be72-3665-40ed-bf5c-4f4df4c8b4f3`), zodat de link geen organisatienaam bevat. Publiceer `index.html`, `roadmap.html`, `roadmap-data.js`, `posts.json`, `themas.json`, `tools.json` en de bestanden in `posts/`, `slides/` (met `slides/img/`) en `instructies/`. Niet `CLAUDE.md` of `build.py`.
+Gedeeld als claude.ai-artifact (`97a6be72-3665-40ed-bf5c-4f4df4c8b4f3`), zodat de link geen organisatienaam bevat. Publiceer `index.html`, `roadmap.html`, `roadmap-data.js`, `posts.json`, `themas.json`, `tools.json` en de bestanden in `posts/`, `slides/` (met `slides/img/`) en `instructies/`. Niet `CLAUDE.md`, `build.py` of `huisstijl.py`.
 
 ## Bron en artifact
 
@@ -37,4 +37,5 @@ Gedeeld als claude.ai-artifact (`97a6be72-3665-40ed-bf5c-4f4df4c8b4f3`), zodat d
 - `starter.html` toont hier alleen de Learning Heroes-variant (Lars, 16 december 2026): geen variantschakelaar en geen algemene blokken. De bronrepo houdt beide varianten. Haal bij het overnemen van een nieuwe `starter.html` de `data-only="algemeen"`-blokken, de `vswitch-wrap` en de navigatielink naar `#ophalen` weg, en laat `setVariant('lh')` vast staan. `starter/multi-mind/` en `starter.json` blijven staan als basis voor de Learning Heroes-variant.
 - Links tussen de pagina's zijn relatief (`research.html#slug`, `research.html#slides-deck/nr`), zodat ze ook in de artifact werken.
 - De naam Learning Heroes mag op deze pagina's staan, ook op de openbare site (Lars, 10 december 2026).
+- Huisstijl Learning Heroes (Lars, 16 december 2026), kleuren uit de Elementor-kit van learningheroes.nl: `--cream` #F9F1FF, `--paper` #FFFFFF, `--esp` #230E47, `--esp-card` #3B006C, `--esp-hover` #4E008F, `--muted` #5E5275, `--accent` #8B00FD, `--accent-dark` #4E008F, `--line` #E4D3F8, `--foam` #F1E1FF, `--cta` #24D76C (alleen als knopvlak met donkere tekst, nooit als tekst). Lettertype Gabarito. De bronrepo houdt de crème/espresso-stijl: haal bij het overnemen van een pagina of `roadmap-data.js` de kleuren en fonts door dezelfde vervanging met `python3 huisstijl.py <bestanden>`.
 - Werk de thema-modals in `index.html` bij als er een artikel of instructie bijkomt.

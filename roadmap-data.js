@@ -4,11 +4,11 @@ window.ROADMAP = {
   "thema": {
     "git": {
       "titel": "Git en GitHub",
-      "kleur": "#2A1D17"
+      "kleur": "#230E47"
     },
     "agent": {
       "titel": "Agentic coding tools",
-      "kleur": "#E4572E"
+      "kleur": "#8B00FD"
     },
     "context": {
       "titel": "Context engineering",
@@ -20,7 +20,7 @@ window.ROADMAP = {
     },
     "team": {
       "titel": "Samenwerken in een team",
-      "kleur": "#8A7262"
+      "kleur": "#776A90"
     }
   },
   "grootte": {
