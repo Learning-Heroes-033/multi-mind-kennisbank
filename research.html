@@ -647,9 +647,10 @@ html.deck-mode { scroll-snap-type: y proximity; scroll-padding-top: var(--deck-t
 .pp-cards-grid .deck-card { grid-column: span 2; }
 @media (max-width: 700px) { .pp-cards-grid .deck-card { grid-column: auto; } }
 /* Kanbanbord: kolommen naast elkaar, kaarten eronder */
-.s-kanban { background: var(--paper); background-image: radial-gradient(rgba(128,107,89,.22) 1px, transparent 1px); background-size: 18px 18px; }
+.s-kanban { background: var(--paper); background-image: radial-gradient(rgba(35,14,71,.16) 1px, transparent 1px); background-size: 18px 18px; }
 .s-kanban .slide-body { display: grid; grid-template-columns: repeat(3, minmax(240px, 1fr)); grid-template-rows: auto auto 1fr; column-gap: 20px; max-width: none; overflow-x: auto; padding-bottom: 8px; }
-.s-kanban .slide-body > h2 { grid-column: 1 / -1; grid-row: 1; }
+.s-kanban .slide-body { row-gap: 0; }
+.s-kanban .slide-body > h2 { grid-column: 1 / -1; grid-row: 1; margin-bottom: 28px; }
 .s-kanban .slide-body > h4 { grid-row: 2; width: auto; padding: 10px 14px; border-radius: 12px 12px 0 0; background: var(--esp); color: var(--foam); font-family: var(--f-mono); font-size: 13px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; margin: 0; }
 .s-kanban .slide-body > ul { grid-row: 3; list-style: none; margin: 0; padding: 14px; display: grid; gap: 12px; align-content: start; background: rgba(249,241,255,.85); border: 2px solid var(--esp); border-top: 0; border-radius: 0 0 14px 14px; }
 .s-kanban .slide-body > ul li { display: block !important; padding: 0; margin: 0; background: none; border: 0; }
@@ -1034,6 +1035,20 @@ mark { background: var(--foam); color: var(--esp); border-radius: 4px; padding: 
 @media (max-width: 440px) { .nav .menu-btn { width: 40px; height: 40px; } }
 @media (max-width: 800px) { .switch a.sw-starter { display: none; } }
 @media (max-width: 860px) { .switch a.sw-road:not([aria-current]) { display: none; } }
+
+/* Labels: kleine eyebrow-teksten boven een titel staan als label, zoals op learningheroes.nl */
+.step .mono, .mw .mono, .ex-links small, .s-overzicht .slide-body h3, .blok h3,
+.phases .level small, .track small, .instr-prep > .mono, .instr-need > .mono, .instr-track > .mono {
+  display: inline-flex; align-items: center; justify-self: start; width: fit-content;
+  padding: 5px 11px; border-radius: 999px; background: var(--foam); color: var(--accent-dark);
+  font-family: var(--f-mono); font-weight: 500; font-size: 11px; letter-spacing: .08em; line-height: 1.2; text-transform: uppercase; opacity: 1;
+}
+.st-label, .art-kicker > .mono, .art-rel > .mono, .instr-kicker > .mono {
+  display: inline-flex; align-items: center; justify-self: start; width: fit-content;
+  padding: 5px 11px; border-radius: 999px; background: rgba(241,225,255,.14); color: var(--foam);
+  font-size: 11px; letter-spacing: .08em; line-height: 1.2; text-transform: uppercase; opacity: 1;
+}
+.instr-kicker > .mono { background: var(--esp); color: var(--foam); }
 </style>
 </head>
 <body>

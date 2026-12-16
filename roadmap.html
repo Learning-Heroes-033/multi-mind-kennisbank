@@ -410,6 +410,20 @@ html.sw-compact .switch .sw-menu a[aria-current="page"] { background: var(--esp)
 .rm-bar [hidden] { display: none !important; }
 @media (max-width: 860px) { .switch a.sw-road:not([aria-current]) { display: none; } }
 @media (max-width: 700px) { .switch a.sw-starter { display: none; } }
+
+/* Labels: kleine eyebrow-teksten boven een titel staan als label, zoals op learningheroes.nl */
+.step .mono, .mw .mono, .ex-links small, .s-overzicht .slide-body h3, .blok h3,
+.phases .level small, .track small, .instr-prep > .mono, .instr-need > .mono, .instr-track > .mono {
+  display: inline-flex; align-items: center; justify-self: start; width: fit-content;
+  padding: 5px 11px; border-radius: 999px; background: var(--foam); color: var(--accent-dark);
+  font-family: var(--f-mono); font-weight: 500; font-size: 11px; letter-spacing: .08em; line-height: 1.2; text-transform: uppercase; opacity: 1;
+}
+.st-label, .art-kicker > .mono, .art-rel > .mono, .instr-kicker > .mono {
+  display: inline-flex; align-items: center; justify-self: start; width: fit-content;
+  padding: 5px 11px; border-radius: 999px; background: rgba(241,225,255,.14); color: var(--foam);
+  font-size: 11px; letter-spacing: .08em; line-height: 1.2; text-transform: uppercase; opacity: 1;
+}
+.instr-kicker > .mono { background: var(--esp); color: var(--foam); }
 </style>
 </head>
 <body>
