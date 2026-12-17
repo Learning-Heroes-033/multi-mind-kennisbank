@@ -446,9 +446,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
 .ex-links a { display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); text-decoration: none; font-weight: 500; }
 .ex-links a:hover { border-color: var(--esp); }
 .ex-links small { font-family: var(--f-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.pilot { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; list-style: none; padding: 0; }
-.pilot li { border: 1px solid rgba(249,241,255,.2); border-radius: 18px; padding: 24px; font-family: var(--f-head); font-weight: 600; font-size: 21px; line-height: 1.2; }
-@media (max-width: 860px) { .steps, .pilot { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
 @media (max-width: 700px) { .switch a.sw-starter { display: none; } }
 @media (max-width: 860px) { .switch a.sw-road:not([aria-current]) { display: none; } }
 
@@ -491,7 +489,6 @@ footer .mono { font-size: 12px; color: var(--muted); }
           <li><a href="#momenten">Hoe we starten</a></li>
           <li><a href="#themas">Thema's</a></li>
           <li><a href="#meerwaarde">Meerwaarde</a></li>
-          <li><a href="#begin">Begin klein</a></li>
         </ul>
       </div>
     </div>
@@ -550,7 +547,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
         <button type="button" class="ex-card" data-ex="reviewen-github"><span class="ex-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 8v8"/><path d="M18 10a6 6 0 0 1-6 6H8"/></svg></span><span class="ex-q mono">Thema 04</span><h3>Samen reviewen en bijblijven</h3><p>Kennis synchroniseert vanzelf; de wekelijkse Kennisreview laat zien wat er nieuw is.</p><span class="ex-more">Wat is eraan gekoppeld <span aria-hidden="true">&rarr;</span></span></button>
         <button type="button" class="ex-card" data-ex="ai-zoals-wij"><span class="ex-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 10 3 2-3 2"/><path d="M13 14h4"/></svg></span><span class="ex-q mono">Thema 05</span><h3>AI die werkt zoals wij</h3><p>Instructies en skills, zodat elke tool dezelfde werkwijze volgt.</p><span class="ex-more">Wat is eraan gekoppeld <span aria-hidden="true">&rarr;</span></span></button>
         <button type="button" class="ex-card" data-ex="idee-naar-live"><span class="ex-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5"/><path d="M13 5h6v6"/></svg></span><span class="ex-q mono">Thema 06</span><h3>Van idee naar live</h3><p>Per opdracht de kleinste route, met een preview vóór productie.</p><span class="ex-more">Wat is eraan gekoppeld <span aria-hidden="true">&rarr;</span></span></button>
-        <button type="button" class="ex-card" data-ex="ontwerpen-met-ai"><span class="ex-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9"/><circle cx="12" cy="12" r="3"/></svg></span><span class="ex-q mono">Thema 07</span><h3>Ontwerpen met AI</h3><p>Van gesprek en referenties naar ontwerprichtingen.</p><span class="ex-more">Wat is eraan gekoppeld <span aria-hidden="true">&rarr;</span></span></button>
+        <button type="button" class="ex-card" data-ex="ontwerpen-met-ai"><span class="ex-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9"/><circle cx="12" cy="12" r="3"/></svg></span><span class="ex-q mono">Thema 07</span><h3>Ontwerpen met AI</h3><p>Nu: merkconcept en ontwerprichtingen uit gesprek en referenties. Later onderdeel van het AI-harnas.</p><span class="ex-more">Wat is eraan gekoppeld <span aria-hidden="true">&rarr;</span></span></button>
         <button type="button" class="ex-card" data-ex="kennis-delen"><span class="ex-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2Z"/><path d="M8 7h6"/></svg></span><span class="ex-q mono">Thema 08</span><h3>Kennis delen en leesbaar maken</h3><p>Markdown voor mens en AI, Obsidian als leeslaag.</p><span class="ex-more">Wat is eraan gekoppeld <span aria-hidden="true">&rarr;</span></span></button>
         
       </div>
@@ -628,9 +625,11 @@ footer .mono { font-size: 12px; color: var(--muted); }
 <template id="ex-ontwerpen-met-ai">
   <span class="ex-q mono">Thema 07</span>
   <h2>Ontwerpen met AI</h2>
-  <p class="ex-lead">Een opgenomen gesprek over identiteit werd de bron. Daaruit kwamen een merkconcept in de gedeelde kennis, een eerste beeldmerk en drie richtingen voor een homepage. Een experiment, geen eindontwerp.</p>
-  <h3>Onderdelen</h3>
+  <p class="ex-lead">Ontwerpen met AI is meer dan een beeld laten maken. Nu staat er een eerste stap: een opgenomen gesprek en referenties als bron, met een merkconcept in de gedeelde kennis en een paar ontwerprichtingen. Een experiment, geen eindontwerp.</p>
+  <h3>Wat er nu staat</h3>
   <ul><li>Gesprek en referenties als bron</li><li>Merkconcept vastgelegd in de gedeelde kennis</li><li>Eerste beeldmerk en drie richtingen</li></ul>
+  <h3>Wat later komt: het AI-harnas</h3>
+  <p>Dit thema wordt onderdeel van het harnas: de laag die alles combineert. Daarin krijgen een design system, een communicatiesysteem, een development- en een technisch systeem elk een eigen plek, met componenten en structuren die aan elkaar gekoppeld zijn. Vanuit die samenhang kun je met prompts bouwen. Dat is complex en wordt in een latere stap uitgewerkt.</p>
   <h3>Verder lezen</h3>
   <ul class="ex-links"><li><a href="research.html#slides-ai-hackathon-in-slides/24">In de presentatie<small>Slide 24</small></a></li></ul>
   <h3>Voor Learning Heroes</h3>
@@ -675,21 +674,6 @@ footer .mono { font-size: 12px; color: var(--muted); }
     </div>
   </section>
 
-  <section id="begin" class="bg-esp">
-    <div class="wrap">
-      <div class="head">
-        <span class="mono pill pill-dark"><span class="num">04</span>Begin klein</span>
-        <h2>Een pilot met één team en één onderwerp.</h2>
-        <p>Drie vragen om samen te beantwoorden voordat je begint.</p>
-      </div>
-      <ul class="pilot">
-        <li>Welke kennis is geschikt om te delen?</li>
-        <li>Welke tools en rechten zijn nodig?</li>
-        <li>Wie valideert de kennis, en wanneer?</li>
-      </ul>
-      <div class="ctas" style="margin-top:40px"><a href="research.html#slides-ai-hackathon-in-slides/28" class="btn btn-primary">Naar het slot van de presentatie <span class="arrow" aria-hidden="true">&rarr;</span></a></div>
-    </div>
-  </section>
 </main>
 
 <footer>
