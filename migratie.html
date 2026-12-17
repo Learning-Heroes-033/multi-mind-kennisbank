@@ -440,6 +440,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
 .mig-steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; }
 .mig-steps .card { display: grid; gap: 8px; align-content: start; }
 .tool-frame { width: 100%; height: 1400px; border: 0; border-radius: 18px; background: #f8f7fa; display: block; }
+.prompt-head .btn { white-space: nowrap; }
 .tool-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
 @media (max-width: 1000px) { .mig-steps { grid-template-columns: repeat(2, minmax(0,1fr)); } }
 @media (max-width: 600px) { .mig-steps { grid-template-columns: 1fr; } .tool-frame { height: 1600px; } }
@@ -527,7 +528,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
       </div>
       <div class="mig-steps">
         <div class="card"><span class="mono pill">1 · Uitlezen</span><h3>Deep scan per oude chat</h3><p>Plak de <a href="#prompt-deepscan">deep-scan-prompt</a> in een oude chat. Je AI maakt een lijst met punten, elk met een voorgesteld label.</p></div>
-        <div class="card"><span class="mono pill">2 · Inlezen</span><h3>Verzamelen en inlezen</h3><p>Upload de bestanden in je <a href="#prompt-project">migratieproject</a>, zeg "maak de review" en kies de bestanden in de tool hieronder.</p></div>
+        <div class="card"><span class="mono pill">2 · Inlezen</span><h3>Verzamelen en inlezen</h3><p>Upload de bestanden in je <a href="#prompt-project">migratieproject</a>, zeg "maak de review" en kies de bestanden in de <a href="#tool">tool</a>.</p></div>
         <div class="card"><span class="mono pill">3 · Nalopen</span><h3>Per bestand en per label</h3><p>Controleer elk punt. Bij twijfel kies je met één tik; bij twee opties zonder keuze gaat het naar beide plekken.</p></div>
         <div class="card"><span class="mono pill">4 · Vastleggen</span><h3>Naar Claude Code</h3><p>Kopieer het resultaat en geef het met de <a href="#prompt-vastleggen">vastleg-opdracht</a> aan Claude Code, dat de kennis in de juiste repository zet.</p></div>
       </div>
@@ -537,9 +538,9 @@ footer .mono { font-size: 12px; color: var(--muted); }
   <section id="teksten" class="bordered">
     <div class="wrap">
       <div class="head">
-        <span class="mono pill"><span class="num">02</span>Teksten om te kopiëren</span>
-        <h2>De prompts voor de migratie.</h2>
-        <p>Drie teksten, in de volgorde waarin je ze gebruikt. Kopieer ze met de knop en plak ze ongewijzigd.</p>
+        <span class="mono pill"><span class="num">02</span>Stap voor stap</span>
+        <h2>De prompts en de tool.</h2>
+        <p>Vier stappen, in de volgorde waarin je ze doet: drie teksten om te kopiëren en de tool. Kopieer de teksten met de knop en plak ze ongewijzigd.</p>
       </div>
       <div class="prompt-list">
         <div class="prompt-card" id="prompt-project"><div class="prompt-head"><div><span class="mono pill">1 · Eenmalig</span><h3>Instructie voor je migratieproject</h3><p>Maak in Claude of ChatGPT een eigen project <b>Kennismigratie</b> (niet gedeeld) en plak dit bij Instructies.</p></div><button type="button" class="btn btn-primary copy-btn" data-copy="prompt-project-txt">Kopieer</button></div><pre class="prompt-txt" id="prompt-project-txt">Dit project is mijn kennismigratie naar de Multi-Mind van Learning Heroes. Ik upload hier deep-scan-bestanden, één per oude chat. Elk punt staat op één regel: - [C-01] korte titel | Label: ... | Kopje: ... | Zeker: ... | Datum: ... | Beschrijving: ... | Citaten: ... | Context: ... | Waarom: ... | Opties: ... (alleen bij TWIJFEL)
@@ -632,22 +633,12 @@ Oplevering
 Geef het resultaat als downloadbaar Markdown-bestand met de naam &lt;jjjj-mm-dd&gt;-&lt;korte-chattitel&gt;.md. Kun je geen bestand maken, zet het dan volledig in één codeblok.
 
 Begin direct met Fase A en doorloop daarna alle fasen.</pre></div>
-        <div class="prompt-card" id="prompt-vastleggen"><div class="prompt-head"><div><span class="mono pill">3 · Vastleggen</span><h3>Opdracht voor Claude Code</h3><p>Na de review hieronder: open claude.ai/code met multi-mind, management-mind en je eigen personal-mind, plak het resultaat uit de tool en daarna deze zin.</p></div><button type="button" class="btn btn-primary copy-btn" data-copy="prompt-vastleggen-txt">Kopieer</button></div><pre class="prompt-txt" id="prompt-vastleggen-txt">Leg deze migratie vast volgens organization-mind/workflows/kennis-indelen.md.</pre></div>
+        <div class="prompt-card" id="tool"><div class="prompt-head"><div><span class="mono pill">3 · Nalopen</span><h3>Migratiereview</h3><p>Kies het reviewbestand uit je migratieproject en loop elk punt na. Alles blijft in je eigen browser: er wordt niets opgeslagen of verstuurd. Kopieer daarna het resultaat voor stap 4.</p></div><a href="migratie/tool.html" class="btn btn-secondary" target="_blank" rel="noopener">Open op een eigen pagina <span aria-hidden="true">&nearr;</span></a></div><iframe class="tool-frame" src="migratie/tool.html" title="Migratiereview-tool"></iframe></div>
+        <div class="prompt-card" id="prompt-vastleggen"><div class="prompt-head"><div><span class="mono pill">4 · Vastleggen</span><h3>Opdracht voor Claude Code</h3><p>Na de review hierboven: open claude.ai/code met multi-mind, management-mind en je eigen personal-mind, plak het resultaat uit de tool en daarna deze zin.</p></div><button type="button" class="btn btn-primary copy-btn" data-copy="prompt-vastleggen-txt">Kopieer</button></div><pre class="prompt-txt" id="prompt-vastleggen-txt">Leg deze migratie vast volgens organization-mind/workflows/kennis-indelen.md.</pre></div>
       </div>
     </div>
   </section>
 
-  <section id="tool" class="bordered">
-    <div class="wrap">
-      <div class="head">
-        <span class="mono pill"><span class="num">03</span>De tool</span>
-        <h2>Migratiereview.</h2>
-        <p>Alles blijft in je eigen browser: er wordt niets opgeslagen of verstuurd. Werk je liever op een volle pagina, open de tool dan los.</p>
-      </div>
-      <div class="tool-actions"><a href="migratie/tool.html" class="btn btn-secondary" target="_blank" rel="noopener">Open op een eigen pagina <span aria-hidden="true">&nearr;</span></a></div>
-      <iframe class="tool-frame" src="migratie/tool.html" title="Migratiereview-tool"></iframe>
-    </div>
-  </section>
 </main>
 
 <footer>
