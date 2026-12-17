@@ -4,6 +4,7 @@ datum: 2026-12-09
 themas: context-engineering, samenwerken, mcp-skills-hooks, git-github
 samenvatting: De kern om samen doorheen te lopen: waarom een gedeeld geheugen, hoe drie Minds samenkomen, hoe meerdere AI-tools één waarheid delen en hoe GitHub dat bijhoudt.
 artikel: gedeeld-kennisgeheugen
+outdated: Dit deck is niet meer actueel (onder meer drie in plaats van vier lagen) en wordt heringericht of geschrapt.
 ---
 
 <!-- stijl: titel -->

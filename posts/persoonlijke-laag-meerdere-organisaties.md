@@ -6,6 +6,7 @@ themas: context-engineering, samenwerken
 samenvatting: Werk je voor meer dan één organisatie, dan houd je één Personal Mind en geef je elke organisatie haar eigen Organizational en Project Minds. Context, eigenaarschap en toegang blijven zo per organisatie gescheiden.
 status: lopend
 tools: github, chatgpt
+outdated: De Personal Mind staat nu in een eigen privé GitHub-account, niet alleen lokaal, en er is een vierde laag (Management Mind).
 ---
 Je werkt bij organisatie A en daarnaast aan een extern project voor organisatie B. Beide gebruiken een Multi-Mind. Je hoeft je persoonlijke laag niet te dupliceren: je houdt één Personal Mind en elke organisatie houdt haar eigen kennisomgeving.
 

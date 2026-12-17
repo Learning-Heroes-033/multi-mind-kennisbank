@@ -7,6 +7,7 @@ artikel: multi-mind-architectuur
 duur: 2 tot 3 uur, verspreid over een paar dagen
 nodig: Een computer met Terminal, Claude Code, GitHub CLI, Een GitHub-account met tweestapsverificatie, De eigenaren van de organisatie voor een gesprek van 30 minuten
 tools: github
+outdated: Bouwt drie lagen met een lokale Personal Mind en een vast reviewmoment; nu zijn er vier lagen, automatische synchronisatie en de wekelijkse Kennisreview.
 ---
 
 ## Weet wat je gaat bouwen

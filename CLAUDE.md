@@ -39,3 +39,8 @@ Gedeeld als claude.ai-artifact (`97a6be72-3665-40ed-bf5c-4f4df4c8b4f3`), zodat d
 - De naam Learning Heroes mag op deze pagina's staan, ook op de openbare site (Lars, 10 december 2026).
 - Huisstijl Learning Heroes (Lars, 16 december 2026), kleuren uit de Elementor-kit van learningheroes.nl: `--cream` #F9F1FF, `--paper` #FFFFFF, `--esp` #230E47, `--esp-card` #3B006C, `--esp-hover` #4E008F, `--muted` #5E5275, `--accent` #8B00FD, `--accent-dark` #4E008F, `--line` #E4D3F8, `--foam` #F1E1FF, `--cta` #24D76C (alleen als knopvlak met donkere tekst, nooit als tekst). Lettertype Gabarito. Naam in navigatie, footer en `<title>`: "Learning Heroes • AI Harnas", met het Learning Heroes-beeldmerk als inline SVG (`svg.lh-mark`) in plaats van het lagen-icoon. De bronrepo houdt de crème/espresso-stijl: haal bij het overnemen van een pagina of `roadmap-data.js` de kleuren en fonts door dezelfde vervanging met `python3 huisstijl.py <bestanden>`.
 - Werk de thema-modals in `index.html` bij als er een artikel of instructie bijkomt.
+
+## Outdated
+
+- Een artikel, deck of instructie met `outdated: <reden>` in de frontmatter is niet meer actueel. `build.py` neemt het veld over in `posts.json`; `research.html` toont een rood label op de kaart en een melding bovenaan. Gebruik zo'n stuk niet als instructiebron. Haal het veld weg zodra het stuk is bijgewerkt (Lars, 17 december 2026).
+- Actuele opzet (17 december 2026): vier lagen (Organizational, Management, Project, Personal Mind; Personal Mind in een eigen privé GitHub-account), automatische synchronisatie en de wekelijkse Kennisreview in plaats van een reviewvergadering. Zie `index.html#momenten` en de thema's 02 en 04.

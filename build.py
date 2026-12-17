@@ -81,6 +81,7 @@ def parse(path: Path) -> dict:
         "samenvatting": meta["samenvatting"],
         "bron": meta.get("bron", ""),
         "status": meta.get("status", ""),
+        "outdated": meta.get("outdated", ""),
         "leestijd": max(1, round(words / 220)),
     }
 
@@ -131,6 +132,7 @@ def parse_deck(path: Path, post_slugs: set) -> dict:
         "themas": [t.strip() for t in meta["themas"].split(",") if t.strip()],
         "samenvatting": meta["samenvatting"],
         "artikel": artikel,
+        "outdated": meta.get("outdated", ""),
         "slides": len(slides),
     }
 
@@ -165,6 +167,7 @@ def parse_instructie(path: Path, post_slugs: set) -> dict:
         "themas": [t.strip() for t in meta["themas"].split(",") if t.strip()],
         "samenvatting": meta["samenvatting"],
         "artikel": artikel,
+        "outdated": meta.get("outdated", ""),
         "duur": meta.get("duur", ""),
         "nodig": [n.strip() for n in meta.get("nodig", "").split(",") if n.strip()],
         "stappen": len(stappen),

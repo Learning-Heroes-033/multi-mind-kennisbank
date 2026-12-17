@@ -6,6 +6,7 @@ themas: context-engineering, samenwerken, mcp-skills-hooks
 samenvatting: Waarom een team met AI een gedeeld geheugen nodig heeft, wat erin staat en hoe je het samen opbouwt: ophalen, werken, voorstellen, valideren en hergebruiken.
 status: lopend
 tools: github, chatgpt
+outdated: Het onderhoud via een wekelijks reviewmoment van 30 minuten is vervangen door automatische synchronisatie en de wekelijkse Kennisreview.
 ---
 
 ## Wat is een gedeeld kennisgeheugen?

@@ -4,6 +4,7 @@ datum: 2026-12-09
 themas: context-engineering, agentic-tools, mcp-skills-hooks, git-github, samenwerken
 samenvatting: Twee dagen AI-hackathon met Mike: van losse AI-gesprekken naar één gedeelde bron van kennis. De Multi-Mind stap voor stap opgebouwd, de kennisflow van pull tot review, en wat het kan betekenen voor een team.
 tools: chatgpt, copilot, github, vscode
+outdated: Dit deck is niet meer actueel en wordt heringericht of geschrapt.
 ---
 
 <!-- stijl: titel -->

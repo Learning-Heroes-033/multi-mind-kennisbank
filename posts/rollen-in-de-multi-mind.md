@@ -6,6 +6,7 @@ themas: samenwerken, git-github, context-engineering
 samenvatting: De hele kennisflow van een gedeeld AI-geheugen in zes stappen, plus wat je toevoegt als niet iedereen in een organisatie bepaalt wat waar is: eigenaren, domeinen en bijdragers.
 status: lopend
 tools: github
+outdated: Gaat uit van drie lagen, een lokale Personal Mind en een wekelijkse reviewvergadering van 30 minuten. Nu: vier lagen, automatische synchronisatie en de wekelijkse Kennisreview.
 ---
 Een gedeeld kennisgeheugen begint vaak in een klein team waarin iedereen gelijk is: iedereen stelt voor, alles merget vanzelf en samen beslist het team in de wekelijkse review. Dat past bij een team van gelijken. In veel organisaties werkt het anders. Daar bepalen een of twee mensen hoe de organisatie werkt, en zijn de anderen specialist in hun eigen vak.
 
