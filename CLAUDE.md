@@ -48,7 +48,7 @@ Gedeeld als claude.ai-artifact (`97a6be72-3665-40ed-bf5c-4f4df4c8b4f3`), zodat d
 ## Migratiepagina
 
 - `migratie.html` (tab "Migratie" in de navigatie van alle pagina's) legt de migratie uit en toont de migratiereview-tool in een iframe. `migratie/tool.html` is een kopie van het claude.ai-artifact `WHf2QWaf4RwMYvy5tUNT8p` (zelfde als `organization-mind/onboarding/migratie-review.html` in learning-heroes-033/multi-mind, 17 december 2026). De tool draait volledig in de browser en maakt geen verbinding met GitHub. Wordt het artifact bijgewerkt, neem de nieuwe versie dan opnieuw over in `migratie/tool.html`.
-- Stap 5 (`migratie.html#kennisreview`) toont `migratie/kennisreview.html` met de drie verzonnen voorbeeldpunten al geladen (het script in `migratie.html` klikt in de iframe op het voorbeeld). Het bestand is een kopie van `organization-mind/tooling/kennisreview/kennisreview.html` in learning-heroes-033/multi-mind (PR 11, 17 december 2026). Neem het opnemen opnieuw over als dat bestand verandert, en toon hier nooit echte inboxrecords.
+- Stap 5 (`migratie.html#kennisreview`) toont `migratie/kennisreview.html` met de drie verzonnen voorbeeldpunten al geladen (het script in `migratie.html` klikt in de iframe op het voorbeeld). Het bestand is een kopie van `organization-mind/tooling/kennisreview/kennisreview.html` in learning-heroes-033/multi-mind (PR 11, 17 december 2026). Neem het opnieuw over als dat bestand verandert, en toon hier nooit echte inboxrecords.
 - De drie prompts in `migratie.html#teksten` komen letterlijk uit `organization-mind/onboarding/migratie-project.md` en `organization-mind/onboarding/deep-scan.md` in learning-heroes-033/multi-mind (17 december 2026). Neem ze opnieuw over als die bestanden veranderen.
 
 ## Starterset spoor B
