@@ -73,6 +73,26 @@
   ],
   "posts": [
     {
+      "slug": "tickets-afgeschermde-repository",
+      "titel": "Tickets: een afgeschermde repository verbouwen zonder de inhoud te zien",
+      "datum": "2026-12-17",
+      "tijd": "13:29",
+      "bijgewerkt": "2026-12-17",
+      "themas": [
+        "samenwerken",
+        "git-github",
+        "mcp-skills-hooks"
+      ],
+      "samenvatting": "Wie de Multi-Mind bouwt, hoeft niet bij de gevoelige kennis te kunnen. Met een ticket beschrijft de bouwer wat er aan de structuur moet veranderen, en laat een eigenaar met toegang zijn of haar AI het uitvoeren. Met één sneltoets: /ticket.",
+      "bron": "",
+      "status": "lopend",
+      "outdated": "",
+      "leestijd": 2,
+      "tools": [
+        "github"
+      ]
+    },
+    {
       "slug": "migratiereview-kennis-uit-oude-chats",
       "titel": "De migratiereview: kennis uit oude chats nalopen voordat die vastligt",
       "datum": "2026-12-17",
@@ -91,26 +111,6 @@
       "tools": [
         "github",
         "chatgpt"
-      ]
-    },
-    {
-      "slug": "tickets-afgeschermde-repository",
-      "titel": "Tickets: een afgeschermde repository verbouwen zonder de inhoud te zien",
-      "datum": "2026-12-17",
-      "tijd": "",
-      "bijgewerkt": "2026-12-17",
-      "themas": [
-        "samenwerken",
-        "git-github",
-        "mcp-skills-hooks"
-      ],
-      "samenvatting": "Wie de Multi-Mind bouwt, hoeft niet bij de gevoelige kennis te kunnen. Met een ticket beschrijft de bouwer wat er aan de structuur moet veranderen, en laat een eigenaar met toegang zijn of haar AI het uitvoeren. Met één sneltoets: /ticket.",
-      "bron": "",
-      "status": "lopend",
-      "outdated": "",
-      "leestijd": 2,
-      "tools": [
-        "github"
       ]
     },
     {
@@ -394,7 +394,7 @@
       "slug": "ticket-aanmaken",
       "titel": "Een ticket aanmaken voor een afgeschermde repository",
       "datum": "2026-12-17",
-      "tijd": "",
+      "tijd": "13:29",
       "bijgewerkt": "2026-12-17",
       "themas": [
         "samenwerken",

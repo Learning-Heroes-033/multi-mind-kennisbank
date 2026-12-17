@@ -432,10 +432,12 @@
     return IDS.filter(id => id !== 'TWIJFEL' && new RegExp('(^|[^A-Za-z/])' + id.replace('/', '\\/') + '(?![A-Za-z])').test(tekst));
   }
   const isMan = id => id.startsWith('MANAGEMENT/');
-  // Goedgekeurd zonder keuze: bij twijfel tussen organisatie en management wint management, anders allebei.
+  // Goedgekeurd zonder keuze: persoonlijk wint altijd (blijft alleen bij jou), dan management boven organisatie, anders allebei.
   function beidePlekken(p) {
     const o = optiesVan(p);
     if (o.length < 2) return [];
+    const isPers = x => x.startsWith('PERSOONLIJK');
+    if (o.some(isPers)) return o.filter(isPers);
     return o.some(isMan) && o.some(x => !isMan(x)) ? o.filter(isMan) : o;
   }
   const labelTekst = p => p.label === 'TWIJFEL' && p.goedgekeurd && beidePlekken(p).length ? beidePlekken(p).join(' + ') : p.label;
@@ -672,7 +674,7 @@
         ${p.open ? `<div class="context">${citaten.length ? `<b>Letterlijk uit de chat</b>${citaten.map(c => { const m = c.match(/^(Ik|AI|Claude|ChatGPT)\s*:\s*(.*)$/i); return `<blockquote class="citaat">${m ? `<span class="wie">${esc(m[1])}</span>${esc(m[2])}` : esc(c)}</blockquote>`; }).join('')}` : '<b>Letterlijk uit de chat</b><span class="stil">Geen citaten in dit punt. Vraag je AI om ze toe te voegen als je wilt nagaan waar het op rust.</span>'}${p.context ? `<b style="margin-top:10px">Toelichting</b>${esc(p.context)}` : ''}${p.velden['waarom'] ? `<b style="margin-top:8px">Waarom dit label</b>${esc(p.velden['waarom'])}` : ''}</div>` : ''}
         ${p.label === 'TWIJFEL' ? (() => { const o = optiesVan(p), bp = beidePlekken(p);
           return `<div class="keuze"><b>${o.length >= 2 ? `Twijfel tussen ${o.map(esc).join(' en ')}` : 'Nog geen plek gekozen'}</b>
-          <span>${o.length >= 2 ? `Kies waar dit heen gaat. Keur je goed zonder te kiezen, dan ${bp.length === o.length ? 'komt het op beide plekken' : `wordt het ${esc(bp.join(' + '))}: bij twijfel tussen organisatie en management kiezen we management`}.` : 'Kies een plek via Label wijzigen. Keur je goed zonder te kiezen, dan kiest je AI bij het vastleggen.'}</span>
+          <span>${o.length >= 2 ? `Kies waar dit heen gaat. Keur je goed zonder te kiezen, dan ${bp.length === o.length ? 'komt het op beide plekken' : `wordt het ${esc(bp.join(' + '))}: ${bp.some(x => x.startsWith('PERSOONLIJK')) ? 'twijfel of iets persoonlijk is, dan blijft het alleen bij jou' : 'bij twijfel tussen organisatie en management kiezen we management'}`}.` : 'Kies een plek via Label wijzigen. Keur je goed zonder te kiezen, dan kiest je AI bij het vastleggen.'}</span>
           ${o.length >= 2 ? `<div class="keuzeknoppen">${o.map(l => `<button data-actie="kies" data-label="${esc(l)}" data-i="${i}" style="--kleur:${kleur(l)}">${icoon(l)}${esc(l)}</button>`).join('')}</div>` : ''}</div>`; })() : ''}
         ${m.map(x => `<div class="voorstel">
           <div class="voorstelkop"><b><span class="alertico">${icoon('LETOP')}</span>${esc(x.tekst)}</b><span>${esc(x.vraag)}</span></div>
