@@ -540,7 +540,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
       <div class="head">
         <span class="mono pill"><span class="num">02</span>Stap voor stap</span>
         <h2>De prompts en de tool.</h2>
-        <p>Vier stappen, in de volgorde waarin je ze doet: drie teksten om te kopiëren en de tool. Kopieer de teksten met de knop en plak ze ongewijzigd.</p>
+        <p>Vijf stappen, in de volgorde waarin je ze doet: drie teksten om te kopiëren, de migratiereview en een voorbeeld van de wekelijkse Kennisreview. Kopieer de teksten met de knop en plak ze ongewijzigd.</p>
       </div>
       <div class="prompt-list">
         <div class="prompt-card" id="prompt-project"><div class="prompt-head"><div><span class="mono pill">1 · Eenmalig</span><h3>Instructie voor je migratieproject</h3><p>Maak in Claude of ChatGPT een eigen project <b>Kennismigratie</b> (niet gedeeld) en plak dit bij Instructies.</p></div><button type="button" class="btn btn-primary copy-btn" data-copy="prompt-project-txt">Kopieer</button></div><pre class="prompt-txt" id="prompt-project-txt">Dit project is mijn kennismigratie naar de Multi-Mind van Learning Heroes. Ik upload hier deep-scan-bestanden, één per oude chat. Elk punt staat op één regel: - [C-01] korte titel | Label: ... | Kopje: ... | Zeker: ... | Datum: ... | Beschrijving: ... | Citaten: ... | Context: ... | Waarom: ... | Opties: ... (alleen bij TWIJFEL)
@@ -635,6 +635,7 @@ Geef het resultaat als downloadbaar Markdown-bestand met de naam &lt;jjjj-mm-dd&
 Begin direct met Fase A en doorloop daarna alle fasen.</pre></div>
         <div class="prompt-card" id="tool"><div class="prompt-head"><div><span class="mono pill">3 · Nalopen</span><h3>Migratiereview</h3><p>Kies het reviewbestand uit je migratieproject en loop elk punt na. Alles blijft in je eigen browser: er wordt niets opgeslagen of verstuurd. Kopieer daarna het resultaat voor stap 4.</p></div><a href="migratie/tool.html" class="btn btn-secondary" target="_blank" rel="noopener">Open op een eigen pagina <span aria-hidden="true">&nearr;</span></a></div><iframe class="tool-frame" src="migratie/tool.html" title="Migratiereview-tool"></iframe></div>
         <div class="prompt-card" id="prompt-vastleggen"><div class="prompt-head"><div><span class="mono pill">4 · Vastleggen</span><h3>Opdracht voor Claude Code</h3><p>Na de review hierboven: open claude.ai/code met multi-mind, management-mind en je eigen personal-mind, plak het resultaat uit de tool en daarna deze zin.</p></div><button type="button" class="btn btn-primary copy-btn" data-copy="prompt-vastleggen-txt">Kopieer</button></div><pre class="prompt-txt" id="prompt-vastleggen-txt">Leg deze migratie vast volgens organization-mind/workflows/kennis-indelen.md.</pre></div>
+        <div class="prompt-card" id="kennisreview"><div class="prompt-head"><div><span class="mono pill">5 · Elke week</span><h3>Kennisreview</h3><p>Wat je vastlegt komt eerst in de inbox. In de wekelijkse Kennisreview kiest het team per punt wat ermee gebeurt: accepteren, aanpassen of afwijzen. Daarna zet Claude Code het goedgekeurde in de Multi-Mind. Hieronder zie je hoe dat eruitziet, met drie verzonnen voorbeeldpunten.</p></div><a href="migratie/kennisreview.html" class="btn btn-secondary" target="_blank" rel="noopener">Open op een eigen pagina <span aria-hidden="true">&nearr;</span></a></div><iframe class="tool-frame" src="migratie/kennisreview.html" data-voorbeeld title="Voorbeeld van de Kennisreview"></iframe></div>
       </div>
     </div>
   </section>
@@ -688,21 +689,31 @@ Begin direct met Fase A en doorloop daarna alle fasen.</pre></div>
 </script>
 <script>
 (function () {
-  var f = document.querySelector('.tool-frame');
-  if (!f) return;
-  function fit() {
-    try {
-      var d = f.contentDocument;
-      if (!d || !d.body) return;
-      f.style.height = d.body.scrollHeight + 'px';
-    } catch (e) {}
-  }
-  function start() {
-    fit();
-    try { new ResizeObserver(fit).observe(f.contentDocument.body); } catch (e) {}
-  }
-  f.addEventListener('load', start);
-  try { if (f.contentDocument && f.contentDocument.readyState === 'complete' && f.contentDocument.URL !== 'about:blank') start(); } catch (e) {}
+  document.querySelectorAll('.tool-frame').forEach(function (f) {
+    var gestart = false;
+    function fit() {
+      try {
+        var d = f.contentDocument;
+        if (d && d.body) f.style.height = d.body.scrollHeight + 'px';
+      } catch (e) {}
+    }
+    function start() {
+      if (gestart) return;
+      var d;
+      try { d = f.contentDocument; } catch (e) { return; }
+      if (!d || !d.body || d.URL === 'about:blank') return;
+      gestart = true;
+      if (f.hasAttribute('data-voorbeeld')) {
+        var vb = d.getElementById('voorbeeld'), naar = d.getElementById('naarreview');
+        if (vb) vb.click();
+        if (naar && !naar.disabled) naar.click();
+      }
+      fit();
+      try { new ResizeObserver(fit).observe(d.body); } catch (e) {}
+    }
+    f.addEventListener('load', start);
+    try { if (f.contentDocument && f.contentDocument.readyState === 'complete') start(); } catch (e) {}
+  });
 })();
 </script>
 </body>
