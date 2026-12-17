@@ -428,6 +428,12 @@ footer .mono { font-size: 12px; color: var(--muted); }
 .step .mono { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
 .step h3 { font-family: var(--f-head); font-weight: 700; font-size: 24px; line-height: 1.15; }
 .step p { color: var(--muted); font-size: 16px; }
+.step-list { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 6px; color: var(--muted); font-size: 15px; }
+.steps .step-list li { display: list-item; color: var(--muted); font-size: 15px; }
+.steps .step-list li::before { content: none; }
+.step-list a, .step-link { color: var(--accent); font-weight: 600; }
+.step-link { font-size: 15px; text-decoration: none; }
+.step-link:hover { text-decoration: underline; }
 .mw-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .mw { background: var(--paper); border: 2px solid var(--esp); box-shadow: 6px 6px 0 var(--esp); border-radius: 18px; padding: 24px; display: grid; grid-template-rows: auto 2.7em 1fr; gap: 10px; align-content: start; }
 .mw .mono { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
@@ -480,7 +486,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
       <div class="pnav">
         <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg><b class="pnav-label">Op deze pagina</b><svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <ul class="nav-links" id="nav-links">
-          <li><a href="#hackathon">De hackathon</a></li>
+          <li><a href="#momenten">Hoe we starten</a></li>
           <li><a href="#themas">Thema's</a></li>
           <li><a href="#meerwaarde">Meerwaarde</a></li>
           <li><a href="#begin">Begin klein</a></li>
@@ -504,7 +510,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
       </div>
       <aside class="ticket" aria-label="In cijfers">
         <span class="mono pill pill-dark">Hackathon 9 en 10 december 2026</span>
-        <div class="stat"><b>2</b><span>dagen: onderzoeken en uitvoeren</span></div>
+        <div class="stat"><b>3</b><span>momenten: aanloop, introductie en toepassen</span></div>
         <div class="divider"></div>
         <div class="stat"><b>8</b><span>thema's, van gedeeld geheugen tot ontwerpen met AI</span></div>
         <div class="divider"></div>
@@ -513,17 +519,17 @@ footer .mono { font-size: 12px; color: var(--muted); }
     </div>
   </header>
 
-  <section id="hackathon" class="bordered">
+  <section id="momenten" class="bordered">
     <div class="wrap">
       <div class="head">
-        <span class="mono pill"><span class="num">01</span>De hackathon</span>
-        <h2>Van losse vragen naar een werkende opzet.</h2>
-        <p>Alles op deze pagina komt voort uit twee dagen hackathon. De vraag waarmee we begonnen: wat levert AI ons als ontwerpers op, en hoe werken we er samen beter door?</p>
+        <span class="mono pill"><span class="num">01</span>Hoe we starten</span>
+        <h2>Van klaargezette omgeving naar dagelijks gebruik.</h2>
+        <p>De invoering volgt geen vaste dagen, maar momenten. Eerst wordt de omgeving klaargezet, dan delen we de Multi-Mind in een gezamenlijk moment, en daarna leert het gebruik zelf wat beter kan.</p>
       </div>
       <div class="steps">
-        <div class="step"><span class="mono">Dag 1 · Onderzoeken</span><h3>Vragen, thema's en research</h3><p>Eigen vragen op post-its, acht onderzoeksthema's en per thema artikelen, slides en stappenplannen.</p></div>
-        <div class="step"><span class="mono">Dag 2 · Uitvoeren</span><h3>De Multi-Mind in gebruik</h3><p>Het gedeelde geheugen opgezet, de eerste kennis gedeeld en samen gereviewd, en een ontwerpcasus uitgeprobeerd.</p></div>
-        <div class="step"><span class="mono">Nu</span><h3>Een werkwijze om te delen</h3><p>Artikelen, instructies en skills die een ander team kan gebruiken om zelf klein te beginnen.</p></div>
+        <div class="step" id="aanloop"><span class="mono">Aanloop · Voorbereiding</span><h3>De omgeving staat klaar</h3><p>Lars zet als omgevingsarchitect alles klaar, zodat kennis vanaf het eerste moment op de juiste plek terechtkomt.</p><ul class="step-list"><li>GitHub-organisatie en de repositories van de Multi-Mind</li><li>Tools, reviewstappen en vaste formats voor kennis</li><li>De informatieflow: welke kennis naar welke laag gaat, en wie die controleert</li></ul></div>
+        <div class="step" id="moment-1"><span class="mono">Moment 1 · Introductie</span><h3>De Multi-Mind delen</h3><p>Samen met Carolien en Martijn de hele opzet doorlopen en in gebruik nemen.</p><ul class="step-list"><li>Claude en ChatGPT koppelen aan de Multi-Mind</li><li>Migratie: oude chats op de juiste manier uitlezen en met de <a href="research.html#migratiereview-kennis-uit-oude-chats">migratiereview-app</a> ordenen</li><li>Een eigen werkproject aanmaken dat met de nieuwe werkwijze verbonden is</li></ul><a class="step-link" href="starter.html#spoor-gebruikers">Stappen in de Starterset <span aria-hidden="true">&rarr;</span></a></div>
+        <div class="step" id="toepassen"><span class="mono">Daarna · Toepassen</span><h3>Werken, terugkoppelen, verbeteren</h3><p>De momenten daarna staan in het teken van de werkwijze echt uitvoeren.</p><ul class="step-list"><li>Dagelijks werken met de gekoppelde AI-tools en projecten</li><li>Feedback over het gebruik naar de bouwer</li><li>Verbeterpunten worden meegenomen in de omgeving</li></ul></div>
       </div>
     </div>
   </section>
