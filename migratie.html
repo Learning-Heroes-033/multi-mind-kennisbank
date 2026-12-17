@@ -439,11 +439,11 @@ footer .mono { font-size: 12px; color: var(--muted); }
 .instr-kicker > .mono { background: var(--esp); color: var(--foam); }
 .mig-steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; }
 .mig-steps .card { display: grid; gap: 8px; align-content: start; }
-.tool-frame { width: 100%; height: 1400px; border: 0; border-radius: 18px; background: #f8f7fa; display: block; }
+.tool-frame { width: 100%; height: 900px; border: 0; border-radius: 18px; background: #f8f7fa; display: block; }
 .prompt-head .btn { white-space: nowrap; }
 .tool-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
 @media (max-width: 1000px) { .mig-steps { grid-template-columns: repeat(2, minmax(0,1fr)); } }
-@media (max-width: 600px) { .mig-steps { grid-template-columns: 1fr; } .tool-frame { height: 1600px; } }
+@media (max-width: 600px) { .mig-steps { grid-template-columns: 1fr; } .tool-frame { height: 1100px; } }
 @media (max-width: 960px) { .switch a.sw-migratie:not([aria-current]) { display: none; } }
 .prompt-list { display: grid; gap: 20px; }
 .prompt-card { background: var(--paper); border: 2px solid var(--esp); border-radius: 18px; box-shadow: 6px 6px 0 var(--esp); padding: 24px; display: grid; gap: 16px; }
@@ -685,6 +685,25 @@ Begin direct met Fase A en doorloop daarna alle fasen.</pre></div>
     const label = () => btn.setAttribute('aria-label', matchMedia('(max-width: 960px)').matches ? 'Menu' : 'Op deze pagina');
     label(); matchMedia('(max-width: 960px)').addEventListener('change', label);
   })();
+</script>
+<script>
+(function () {
+  var f = document.querySelector('.tool-frame');
+  if (!f) return;
+  function fit() {
+    try {
+      var d = f.contentDocument;
+      if (!d || !d.body) return;
+      f.style.height = d.body.scrollHeight + 'px';
+    } catch (e) {}
+  }
+  function start() {
+    fit();
+    try { new ResizeObserver(fit).observe(f.contentDocument.body); } catch (e) {}
+  }
+  f.addEventListener('load', start);
+  try { if (f.contentDocument && f.contentDocument.readyState === 'complete' && f.contentDocument.URL !== 'about:blank') start(); } catch (e) {}
+})();
 </script>
 </body>
 </html>
