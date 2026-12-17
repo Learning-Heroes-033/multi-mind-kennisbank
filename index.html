@@ -429,8 +429,8 @@ footer .mono { font-size: 12px; color: var(--muted); }
 .step h3 { font-family: var(--f-head); font-weight: 700; font-size: 24px; line-height: 1.15; }
 .step p { color: var(--muted); font-size: 16px; }
 .step-list { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 6px; color: var(--muted); font-size: 15px; }
-.steps .step-list li { display: list-item; color: var(--muted); font-size: 15px; }
-.steps .step-list li::before { content: none; }
+.step-list li { display: list-item; color: var(--muted); font-size: 15px; }
+.step-list li::before { content: none; }
 .step-list a, .step-link { color: var(--accent); font-weight: 600; }
 .step-link { font-size: 15px; text-decoration: none; }
 .step-link:hover { text-decoration: underline; }
@@ -441,6 +441,9 @@ footer .mono { font-size: 12px; color: var(--muted); }
 .mw p { font-size: 15.5px; color: var(--muted); }
 @media (max-width: 1100px) { .mw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .mw-grid { grid-template-columns: 1fr; } .mw { grid-template-rows: auto auto 1fr; } }
+.recap { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; margin-bottom: 48px; }
+.mw-sub { font-family: var(--f-head); font-weight: 700; font-size: 26px; margin-bottom: 20px; }
+@media (max-width: 860px) { .recap { grid-template-columns: 1fr; } }
 .voorstel { display: inline-flex; width: fit-content; padding: 5px 11px; border-radius: 999px; background: var(--accent); color: var(--paper); font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
 .ex-links { display: grid; gap: 8px; list-style: none; padding: 0; }
 .ex-links a { display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); text-decoration: none; font-weight: 500; }
@@ -499,11 +502,11 @@ footer .mono { font-size: 12px; color: var(--muted); }
   <header class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow mono pill">AI-hackathon &nbsp;/&nbsp; Learning Heroes</span>
+        <span class="eyebrow mono pill">AI Harnas &nbsp;/&nbsp; Learning Heroes</span>
         <h1>Eén bron van kennis<br>voor mens en AI.</h1>
-        <p class="hero-intro">In twee dagen AI-hackathon zochten Mike en ik uit hoe AI past in ons dagelijkse ontwerpwerk, en hoe we er samen beter door werken. Het antwoord werd een gedeeld kennisgeheugen: de Multi-Mind. Hieronder de acht thema's waar we in doken, en wat ze voor Learning Heroes kunnen betekenen.</p>
+        <p class="hero-intro">Learning Heroes werkt met AI vanuit één gedeeld kennisgeheugen: de Multi-Mind. Het begon met een AI-hackathon; dit is de stand van nu. Hieronder hoe we starten, de acht thema's van de opzet en wat het Learning Heroes oplevert.</p>
         <div class="ctas">
-          <a href="research.html#slides-ai-hackathon-in-slides" class="btn btn-primary">Bekijk de presentatie <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          <a href="#momenten" class="btn btn-primary">Hoe we starten <span class="arrow" aria-hidden="true">&rarr;</span></a>
           <a href="research.html" class="btn btn-secondary">Alle artikelen en instructies</a>
         </div>
       </div>
@@ -656,20 +659,25 @@ footer .mono { font-size: 12px; color: var(--muted); }
     <div class="wrap">
       <div class="head">
         <span class="mono pill"><span class="num">03</span>Meerwaarde</span>
-        <h2>Wat dit kan betekenen voor Learning Heroes.</h2>
-        <span class="voorstel">Voorstel</span>
-        <p>Per thema een idee voor Product, Design en Technology. Nog niet uitgevoerd: input voor een gesprek.</p>
+        <h2>Wat dit nu betekent voor Learning Heroes.</h2>
+        <span class="voorstel">Stand 17 december 2026</span>
+        <p>Een korte recap: wat is er anders, wat is er beter, en waar ligt de focus. Daaronder de meerwaarde van wat er is bijgekomen.</p>
       </div>
+      <div class="recap">
+        <div class="step"><span class="mono">Wat is anders</span><h3>Een werkende omgeving</h3><ul class="step-list"><li>Geen verslag van een hackathon meer, maar een omgeving die in <a href="#momenten">momenten</a> wordt ingevoerd</li><li>Vier lagen kennis in plaats van drie, met een afgeschermde Management Mind</li><li>Kennis synchroniseert automatisch; de reviewvergadering is vervangen door de wekelijkse Kennisreview</li><li>Skills komen uit één centrale database</li></ul></div>
+        <div class="step"><span class="mono">Wat is beter</span><h3>Veiliger en overzichtelijker</h3><ul class="step-list"><li>Gevoelige kennis heeft een eigen plek, alleen voor de eigenaren</li><li>Kennis uit oude chats komt gecontroleerd in de juiste laag, via de migratiereview</li><li>De eigenaren blijven bij zonder elkaars chats te volgen</li><li>Verouderde stukken zijn gemarkeerd, zodat mens en AI geen oude instructies volgen</li></ul></div>
+        <div class="step"><span class="mono">Waar ligt de focus</span><h3>Invoeren en aanscherpen</h3><ul class="step-list"><li><a href="#moment-1">Moment 1</a> met Carolien en Martijn, daarna toepassen en feedback</li><li>Gemarkeerde artikelen en instructies bijwerken naar de huidige opzet</li><li>Later: de Kennisreview uitbouwen, de skillsdatabase in GitHub inrichten en het AI-harnas</li></ul></div>
+      </div>
+      <h3 class="mw-sub">De meerwaarde van wat er is bijgekomen</h3>
       <div class="mw-grid">
-        <div class="mw"><span class="mono">Thema 01</span><h3>Eén gedeeld geheugen</h3><p>Kennis over leertrajecten, doelgroepen en ontwerpkeuzes blijft niet in losse chats hangen. Nieuwe collega's en elke AI-tool beginnen bij wat het team al weet.</p></div>
-        <div class="mw"><span class="mono">Thema 02</span><h3>Drie lagen kennis</h3><p>Standaarden voor de hele organisatie, gevoelige afspraken tussen de eigenaren, afspraken per product of traject en persoonlijke werkvoorkeuren blijven gescheiden. Deelnemersgegevens en projectbesluiten komen niet in de verkeerde laag.</p></div>
-        <div class="mw"><span class="mono">Thema 03</span><h3>Kennis die vanzelf stroomt</h3><p>Wat iemand vandaag leert in een AI-sessie, staat morgen klaar voor het hele team. Kennis delen wordt een bijproduct van het werk, geen extra taak.</p></div>
-        <div class="mw"><span class="mono">Thema 04</span><h3>Samen reviewen via GitHub</h3><p>De eigenaren blijven van elkaars kennis op de hoogte zonder elk gesprek te delen. Je ziet in één overzicht wat er nieuw is en wie het toevoegde, en duikt alleen dieper waar het nodig is.</p></div>
-        <div class="mw"><span class="mono">Thema 05</span><h3>AI die werkt zoals wij</h3><p>Elke AI-tool volgt dezelfde tone of voice, didactische uitgangspunten en kwaliteitseisen. Wie welke tool gebruikt, maakt dan minder uit voor het resultaat.</p></div>
-        <div class="mw"><span class="mono">Thema 06</span><h3>Van idee naar live</h3><p>Een idee voor een nieuwe module of feature is sneller als klikbaar prototype te testen, met een preview voor collega's voordat het live gaat.</p></div>
-        <div class="mw"><span class="mono">Thema 07</span><h3>Ontwerpen met AI</h3><p>Het design system en de merkrichtlijnen als gedeelde context. Ontwerpen en teksten die met AI gemaakt worden, blijven zo consistent met wat al bestaat.</p></div>
-        <div class="mw"><span class="mono">Thema 08</span><h3>Kennis delen en leesbaar maken</h3><p>Ook collega's die niet technisch zijn, kunnen de kennis lezen en aanvullen. Er hoeft geen nieuw systeem aangeschaft of ingericht te worden.</p></div>
-        
+        <div class="mw"><span class="mono">Aanloop</span><h3>Direct aan de slag</h3><p>De omgeving, de repositories en de informatieflow staan al klaar. Carolien en Martijn hoeven niets zelf in te richten en beginnen meteen met hun eigen werk.</p></div>
+        <div class="mw"><span class="mono">Management Mind</span><h3>Gevoelige kennis veilig</h3><p>Afspraken en inzichten die niet voor iedereen zijn, krijgen een eigen privélaag. Zo kan er meer worden vastgelegd zonder dat het op de verkeerde plek belandt.</p></div>
+        <div class="mw"><span class="mono">Migratie</span><h3>Niets kwijt uit oude chats</h3><p>Kennis uit eerdere gesprekken in ChatGPT en Claude wordt uitgelezen, nagelopen en per laag ingedeeld. Wat al geleerd is, hoeft niet opnieuw bedacht te worden.</p></div>
+        <div class="mw"><span class="mono">Kennisreview</span><h3>Overzicht zonder ruis</h3><p>Eén keer per week per thema wat er nieuw is, door wie en waarom. Kort te lezen, met een link naar de details voor wie dieper wil.</p></div>
+        <div class="mw"><span class="mono">Skillsdatabase</span><h3>Alleen de skills die nodig zijn</h3><p>Iedere AI pakt per project of per vraag de juiste skill uit één bron. Dezelfde kwaliteit, zonder dat iedereen 198 skills hoeft te installeren.</p></div>
+        <div class="mw"><span class="mono">Betrouwbare bron</span><h3>Instructies die kloppen</h3><p>Deze site is ook een instructiebron voor AI. Met de labels voor verouderde stukken voert een AI geen oude stappen uit.</p></div>
+        <div class="mw"><span class="mono">Werkproject</span><h3>Eén werkwijze in elke tool</h3><p>Ieder werkt in een eigen project dat aan de Multi-Mind gekoppeld is, in Claude of ChatGPT. Kennis uit dat werk stroomt vanzelf terug.</p></div>
+        <div class="mw"><span class="mono">Later · AI-harnas</span><h3>Bouwen met prompts</h3><p>Op deze basis komen later design-, communicatie-, development- en technische systemen samen, zodat ontwerpen en bouwen met AI consistent blijft.</p></div>
       </div>
     </div>
   </section>
