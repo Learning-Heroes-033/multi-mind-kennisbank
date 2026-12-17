@@ -437,6 +437,10 @@ footer .mono { font-size: 12px; color: var(--muted); }
   font-size: 11px; letter-spacing: .08em; line-height: 1.2; text-transform: uppercase; opacity: 1;
 }
 .instr-kicker > .mono { background: var(--esp); color: var(--foam); }
+.db-flow { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; }
+.db-flow .card { display: grid; gap: 10px; align-content: start; }
+.db-note { margin-top: 24px; color: var(--muted); max-width: 760px; }
+@media (max-width: 860px) { .db-flow { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -458,6 +462,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
       <div class="pnav">
         <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg><b class="pnav-label">Op deze pagina</b><svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <ul class="nav-links" id="nav-links">
+          <li><a href="#database">Skillsdatabase</a></li>
           <li><a href="#uitleg">Uitleg</a></li>
           <li><a href="#begrippen">Begrippen</a></li>
           <li><a href="#overzicht">Overzicht</a></li>
@@ -478,8 +483,8 @@ footer .mono { font-size: 12px; color: var(--muted); }
         <h1>Alle skills,<br>op &eacute;&eacute;n plek.</h1>
         <p class="hero-intro">Welke Claude-skills we gebruiken, waarvoor ze zijn en wanneer je ze inzet. Per categorie, met een label voor wat essentieel is voor de Multi-Mind. Onderaan staat een prompt die alles in &eacute;&eacute;n keer installeert.</p>
         <div class="ctas">
-          <a href="#overzicht" class="btn btn-primary">Bekijk het overzicht <span class="arrow" aria-hidden="true">&rarr;</span></a>
-          <a href="#installeren" class="btn btn-secondary">Naar de installatieprompt</a>
+          <a href="#database" class="btn btn-primary">Hoe skills worden ingezet <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          <a href="#overzicht" class="btn btn-secondary">Bekijk het overzicht</a>
         </div>
       </div>
       <aside class="ticket" aria-label="In cijfers">
@@ -494,6 +499,22 @@ footer .mono { font-size: 12px; color: var(--muted); }
       </aside>
     </div>
   </header>
+
+  <section id="database" class="bordered bg-paper">
+    <div class="wrap">
+      <div class="head">
+        <span class="mono pill">Richting · in opbouw</span>
+        <h2>Eén skillsdatabase, per project en per vraag erbij gepakt.</h2>
+        <p>198 skills is te veel om iedereen alles te laten installeren, en niet iedereen wil elke skill. Daarom komen alle skills in één centrale database. Je eigen AI pakt er alleen bij wat de taak nodig heeft.</p>
+      </div>
+      <div class="db-flow">
+        <div class="card"><span class="mono pill">1 · Eén plek</span><h3>Centrale database</h3><p>Alle skills staan op één plek in de Multi-Mind, met per skill waarvoor en wanneer. Geen losse kopieën per persoon.</p></div>
+        <div class="card"><span class="mono pill">2 · Per project</span><h3>Gekoppeld aan projecten</h3><p>Een project verwijst naar de skills die erbij horen. Wie in dat project werkt, krijgt die set vanzelf mee.</p></div>
+        <div class="card"><span class="mono pill">3 · Per vraag</span><h3>Contextueel aangeroepen</h3><p>Claude, ChatGPT of een andere AI haalt een skill op zodra een vraag erom vraagt, ook buiten een vast project.</p></div>
+      </div>
+      <p class="db-note">De indeling in GitHub volgt later. Tot die tijd is het overzicht hieronder de lijst met alles wat beschikbaar is; de labels Essentieel, Handig en Optioneel helpen kiezen.</p>
+    </div>
+  </section>
 
   <section id="uitleg" class="bordered">
     <div class="wrap">
