@@ -94,6 +94,26 @@
       ]
     },
     {
+      "slug": "tickets-afgeschermde-repository",
+      "titel": "Tickets: een afgeschermde repository verbouwen zonder de inhoud te zien",
+      "datum": "2026-12-17",
+      "tijd": "",
+      "bijgewerkt": "2026-12-17",
+      "themas": [
+        "samenwerken",
+        "git-github",
+        "mcp-skills-hooks"
+      ],
+      "samenvatting": "Wie de Multi-Mind bouwt, hoeft niet bij de gevoelige kennis te kunnen. Met een ticket beschrijft de bouwer wat er aan de structuur moet veranderen, en laat een eigenaar met toegang zijn of haar AI het uitvoeren. Met één sneltoets: /ticket.",
+      "bron": "",
+      "status": "lopend",
+      "outdated": "",
+      "leestijd": 2,
+      "tools": [
+        "github"
+      ]
+    },
+    {
       "slug": "github-account-of-organisatie",
       "titel": "GitHub-account of GitHub-organisatie: wat kies je?",
       "datum": "2026-12-16",
@@ -370,6 +390,31 @@
     }
   ],
   "instructies": [
+    {
+      "slug": "ticket-aanmaken",
+      "titel": "Een ticket aanmaken voor een afgeschermde repository",
+      "datum": "2026-12-17",
+      "tijd": "",
+      "bijgewerkt": "2026-12-17",
+      "themas": [
+        "samenwerken",
+        "git-github",
+        "mcp-skills-hooks"
+      ],
+      "samenvatting": "Beschrijf met /ticket wat er aan de structuur van de management-mind moet veranderen, zet het ticket klaar in de organisatie-mind en geef een eigenaar het seintje om het uit te laten voeren.",
+      "artikel": "tickets-afgeschermde-repository",
+      "outdated": "",
+      "duur": "5 tot 10 min per ticket",
+      "nodig": [
+        "Claude Code of claude.ai/code met de multi-mind",
+        "De skill ticket (zit in de multi-mind)",
+        "Een eigenaar met toegang tot de management-mind"
+      ],
+      "stappen": 7,
+      "tools": [
+        "github"
+      ]
+    },
     {
       "slug": "eerste-project-kiezen",
       "titel": "Een eerste project kiezen en aansluiten",
