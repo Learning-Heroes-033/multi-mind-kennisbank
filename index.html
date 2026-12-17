@@ -446,9 +446,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
 .ex-links a { display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); text-decoration: none; font-weight: 500; }
 .ex-links a:hover { border-color: var(--esp); }
 .ex-links small { font-family: var(--f-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.pilot { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; list-style: none; padding: 0; }
-.pilot li { border: 1px solid rgba(249,241,255,.2); border-radius: 18px; padding: 24px; font-family: var(--f-head); font-weight: 600; font-size: 21px; line-height: 1.2; }
-@media (max-width: 860px) { .steps, .pilot { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
 @media (max-width: 700px) { .switch a.sw-starter { display: none; } }
 @media (max-width: 860px) { .switch a.sw-road:not([aria-current]) { display: none; } }
 
@@ -491,7 +489,6 @@ footer .mono { font-size: 12px; color: var(--muted); }
           <li><a href="#momenten">Hoe we starten</a></li>
           <li><a href="#themas">Thema's</a></li>
           <li><a href="#meerwaarde">Meerwaarde</a></li>
-          <li><a href="#begin">Begin klein</a></li>
         </ul>
       </div>
     </div>
@@ -677,21 +674,6 @@ footer .mono { font-size: 12px; color: var(--muted); }
     </div>
   </section>
 
-  <section id="begin" class="bg-esp">
-    <div class="wrap">
-      <div class="head">
-        <span class="mono pill pill-dark"><span class="num">04</span>Begin klein</span>
-        <h2>Een pilot met één team en één onderwerp.</h2>
-        <p>Drie vragen om samen te beantwoorden voordat je begint.</p>
-      </div>
-      <ul class="pilot">
-        <li>Welke kennis is geschikt om te delen?</li>
-        <li>Welke tools en rechten zijn nodig?</li>
-        <li>Wie valideert de kennis, en wanneer?</li>
-      </ul>
-      <div class="ctas" style="margin-top:40px"><a href="research.html#slides-ai-hackathon-in-slides/28" class="btn btn-primary">Naar het slot van de presentatie <span class="arrow" aria-hidden="true">&rarr;</span></a></div>
-    </div>
-  </section>
 </main>
 
 <footer>
