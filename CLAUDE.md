@@ -39,3 +39,7 @@ Gedeeld als claude.ai-artifact (`97a6be72-3665-40ed-bf5c-4f4df4c8b4f3`), zodat d
 - De naam Learning Heroes mag op deze pagina's staan, ook op de openbare site (Lars, 10 december 2026).
 - Huisstijl Learning Heroes (Lars, 16 december 2026), kleuren uit de Elementor-kit van learningheroes.nl: `--cream` #F9F1FF, `--paper` #FFFFFF, `--esp` #230E47, `--esp-card` #3B006C, `--esp-hover` #4E008F, `--muted` #5E5275, `--accent` #8B00FD, `--accent-dark` #4E008F, `--line` #E4D3F8, `--foam` #F1E1FF, `--cta` #24D76C (alleen als knopvlak met donkere tekst, nooit als tekst). Lettertype Gabarito. Naam in navigatie, footer en `<title>`: "Learning Heroes • AI Harnas", met het Learning Heroes-beeldmerk als inline SVG (`svg.lh-mark`) in plaats van het lagen-icoon. De bronrepo houdt de crème/espresso-stijl: haal bij het overnemen van een pagina of `roadmap-data.js` de kleuren en fonts door dezelfde vervanging met `python3 huisstijl.py <bestanden>`.
 - Werk de thema-modals in `index.html` bij als er een artikel of instructie bijkomt.
+
+## Migratiepagina
+
+- `migratie.html` (tab "Migratie" in de navigatie van alle pagina's) legt de migratie uit en toont de migratiereview-tool in een iframe. `migratie/tool.html` is een kopie van het claude.ai-artifact `WHf2QWaf4RwMYvy5tUNT8p` (zelfde als `organization-mind/onboarding/migratie-review.html` in learning-heroes-033/multi-mind, 17 december 2026). De tool draait volledig in de browser en maakt geen verbinding met GitHub. Wordt het artifact bijgewerkt, neem de nieuwe versie dan opnieuw over in `migratie/tool.html`.
