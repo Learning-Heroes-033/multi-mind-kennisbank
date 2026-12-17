@@ -44,3 +44,7 @@ Gedeeld als claude.ai-artifact (`97a6be72-3665-40ed-bf5c-4f4df4c8b4f3`), zodat d
 
 - Een artikel, deck of instructie met `outdated: <reden>` in de frontmatter is niet meer actueel. `build.py` neemt het veld over in `posts.json`; `research.html` toont een rood label op de kaart en een melding bovenaan. Gebruik zo'n stuk niet als instructiebron. Haal het veld weg zodra het stuk is bijgewerkt (Lars, 17 december 2026).
 - Actuele opzet (17 december 2026): vier lagen (Organizational, Management, Project, Personal Mind; Personal Mind in een eigen privé GitHub-account), automatische synchronisatie en de wekelijkse Kennisreview in plaats van een reviewvergadering. Zie `index.html#momenten` en de thema's 02 en 04.
+
+## Migratiepagina
+
+- `migratie.html` (tab "Migratie" in de navigatie van alle pagina's) legt de migratie uit en toont de migratiereview-tool in een iframe. `migratie/tool.html` is een kopie van het claude.ai-artifact `WHf2QWaf4RwMYvy5tUNT8p` (zelfde als `organization-mind/onboarding/migratie-review.html` in learning-heroes-033/multi-mind, 17 december 2026). De tool draait volledig in de browser en maakt geen verbinding met GitHub. Wordt het artifact bijgewerkt, neem de nieuwe versie dan opnieuw over in `migratie/tool.html`.
