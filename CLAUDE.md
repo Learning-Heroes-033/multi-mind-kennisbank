@@ -49,3 +49,7 @@ Gedeeld als claude.ai-artifact (`97a6be72-3665-40ed-bf5c-4f4df4c8b4f3`), zodat d
 
 - `migratie.html` (tab "Migratie" in de navigatie van alle pagina's) legt de migratie uit en toont de migratiereview-tool in een iframe. `migratie/tool.html` is een kopie van het claude.ai-artifact `WHf2QWaf4RwMYvy5tUNT8p` (zelfde als `organization-mind/onboarding/migratie-review.html` in learning-heroes-033/multi-mind, 17 december 2026). De tool draait volledig in de browser en maakt geen verbinding met GitHub. Wordt het artifact bijgewerkt, neem de nieuwe versie dan opnieuw over in `migratie/tool.html`.
 - De drie prompts in `migratie.html#teksten` komen letterlijk uit `organization-mind/onboarding/migratie-project.md` en `organization-mind/onboarding/deep-scan.md` in learning-heroes-033/multi-mind (17 december 2026). Neem ze opnieuw over als die bestanden veranderen.
+
+## Starterset spoor B
+
+- De kopieerbare teksten in `starter.html#spoor-gebruikers` zijn letterlijke kopieën van de codeblokken in `organization-mind/onboarding/` van learning-heroes-033/multi-mind (`claude-project.md`, `chatgpt-project.md`, `kennis-ophalen.md`, `deep-scan.md`, `migratie-project.md`; stand 17 december 2026, na PR 3 en 4). Pas ze daar aan en neem ze hier letterlijk over, niet andersom.

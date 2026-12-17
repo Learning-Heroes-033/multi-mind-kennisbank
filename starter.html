@@ -613,7 +613,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
 <div class="card"><span class="path">.github/</span><h3>Automatisch mergen en rollen</h3><ul><li>Workflow die kennis-PR's vanzelf merget</li><li>kennis-check.sh: is dit alleen kennis?</li><li>kennis-rollen.sh: mag deze auteur direct?</li><li>Voorbeeld-rollenbestand voor eigenaren en domeinen</li></ul></div>
 <div class="card"><span class="path">organization-mind/tooling/claude-code/</span><h3>Kennisflow voor Claude Code</h3><ul><li>Hooks: bij de start ophalen, onderweg concepten</li><li>install.sh met proefrun en back-up</li><li>Korte opdrachten /k-pull en /k-push</li><li>Alleen Claude Code, lokaal. ChatGPT en Claude-projecten: zie <a href="#aansluiten">onboarding</a></li></ul></div>
 <div class="card"><span class="path">project-template/</span><h3>Project Mind</h3><ul><li>Kopieer naar een private repo per project</li><li>AGENTS.md en CLAUDE.md met verwijzingen</li><li>Lees- maar geen schrijfrechten op multi-mind</li></ul></div>
-<div class="card"><span class="path">personal-template/</span><h3>Personal Mind</h3><ul><li>Kopieer naar ~/personal-mind op je eigen computer</li><li>Profiel en voorkeuren, alleen voorbeeldtekst</li><li>Nooit in git of een gedeelde map</li></ul></div>
+<div class="card"><span class="path">personal-template/</span><h3>Personal Mind</h3><ul><li>Wordt een private repository personal-mind in je eigen GitHub-account</li><li>Profiel en voorkeuren, alleen voorbeeldtekst</li><li>Nooit in git of een gedeelde map</li></ul></div>
 <div class="card card-extra"><span class="path">organization-mind/onboarding/</span><h3>Extra: nieuwe mensen aansluiten</h3><ul><li>Checklist voor &eacute;&eacute;n sessie op de dag zelf, in vier fases</li><li>Twee routes: kennisdeler (alleen projecten) of bouwer (lokaal)</li><li>Claude- en ChatGPT-project koppelen, met instructie om te plakken</li><li>Bestaande chats omzetten in kennisvoorstellen, ook met een deep scan per chat</li></ul><a href="#aansluiten">Zo sluit je mensen aan &rarr;</a></div>
       </div>
       <div class="lh-extra">
@@ -641,7 +641,7 @@ footer .mono { font-size: 12px; color: var(--muted); }
       </div>
       <div class="tracks" role="tablist" aria-label="Kies je spoor">
         <a class="track" href="#spoor-architect" role="tab" aria-selected="true" aria-controls="paneel-architect"><small>Spoor A · 10 stappen</small><b>Systeemarchitect</b><span>GitHub-organisatie, repo, rollen, automatisch mergen, hooks, en Martijn en Carolien uitnodigen. Op een Mac, met Claude Code.</span></a>
-        <a class="track" href="#spoor-gebruikers" role="tab" aria-selected="false" aria-controls="paneel-gebruikers"><small>Spoor B · 7 stappen</small><b>Martijn en Carolien</b><span>Inloggen, je AI&#x27;s koppelen, kennis ophalen en vastleggen, en de wekelijkse review. Geen Terminal, geen lokale map.</span></a>
+        <a class="track" href="#spoor-gebruikers" role="tab" aria-selected="false" aria-controls="paneel-gebruikers"><small>Spoor B · 8 stappen</small><b>Martijn en Carolien</b><span>Inloggen, je AI&#x27;s koppelen, kennis uit oude chats migreren en vastleggen, en de wekelijkse Kennisreview. Geen Terminal, geen lokale map.</span></a>
       </div>
       <div class="track-panel" id="paneel-architect" role="tabpanel">
       <h3 class="track-title" id="spoor-architect">Spoor A · Systeemarchitect</h3>
@@ -699,17 +699,26 @@ gh api -X PUT orgs/Learning-Heroes-033/teams/eigenaren/memberships/&lt;login&gt;
       <h3 class="track-title" id="spoor-gebruikers">Spoor B · Martijn en Carolien</h3>
       <p class="track-note">Voor Martijn en Carolien, de eigenaren. Alleen de essentie, in de browser of de app. Geen Terminal, geen lokale map. Lars zit erbij als systeemarchitect en doet de rest.</p>
       <ol class="lh-steps">
-          <li class="lh-step lh-step-plain"><div class="lh-step-text"><h3>Inloggen</h3><p>Maak een gratis account op github.com, geef je login door en accepteer de uitnodiging in je mail. Log in op Claude en ChatGPT. Wachtwoorden typ je zelf.</p></div></li>
-          <li class="lh-step"><div class="lh-step-text"><h3>Je AI&#x27;s koppelen</h3><p>Claude: nieuw project &ldquo;Learning Heroes&rdquo;, bij Projectkennis GitHub, <code>multi-mind</code>, map <code>organization-mind/</code>, en plak deze instructie. ChatGPT: hetzelfde, met GitHub als app. Test: &ldquo;Wat staat er in onze INDEX?&rdquo;</p></div><div class="lh-step-code"><div class="snippet"><div class="snippet-bar"><span class="snippet-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="snippet-lang mono">Projectinstructie</span><button type="button" class="snippet-copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Kopieer</span></button></div>
+          <li class="lh-step lh-step-plain"><div class="lh-step-text"><h3>Inloggen en toegang</h3><p>Maak een gratis account op github.com, geef je login door en accepteer de uitnodiging in je mail. Lars geeft je toegang tot <code>multi-mind</code> en, als eigenaar, tot <code>management-mind</code>. In je eigen account komt een private repository <code>personal-mind</code>, alleen voor jou. Klik op github.com bij <code>multi-mind</code> en <code>management-mind</code> op <b>Watch</b> (Custom, Issues): zo krijg je het weekbericht per mail. Log in op Claude en ChatGPT; wachtwoorden typ je zelf.</p></div></li>
+          <li class="lh-step"><div class="lh-step-text"><h3>Je AI&#x27;s koppelen</h3><p>Claude: nieuw project &ldquo;Learning Heroes&rdquo;, bij Projectkennis <b>GitHub</b>, <code>learning-heroes-033/multi-mind</code>, alleen de map <code>organization-mind/</code>, en plak de Claude-instructie. ChatGPT: koppel GitHub bij Instellingen, Apps, maak een project &ldquo;Learning Heroes&rdquo; en plak de ChatGPT-instructie. Voeg in je <b>eigen</b> projecten ook je <code>personal-mind</code> toe, nooit in een gedeeld project. Test: &ldquo;Wat staat er in onze INDEX en wat is nog leeg?&rdquo;</p></div><div class="lh-step-code"><div class="snippet"><div class="snippet-bar"><span class="snippet-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="snippet-lang mono">Projectinstructie Claude</span><button type="button" class="snippet-copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Kopieer</span></button></div>
 <pre><code>Je werkt voor Learning Heroes. De projectkennis is de Multi-Mind uit GitHub (organization-mind/). Begin bij INDEX.md.
+
 - Gebruik de Multi-Mind als bron van waarheid voor ons aanbod, verhaal, tone of voice, design, didactiek en werkwijzen. Noem het bestand waar je iets vandaan haalt.
 - Staat iets er niet of staat er &quot;in te vullen&quot;, zeg dat dan en gok niet.
-- Komt er een besluit, les of herbruikbare aanpak langs die nog niet in de Multi-Mind staat, stel dan aan het eind voor om er een kennisvoorstel van te maken in het formaat van organization-mind/skills/knowledge-push/templates/knowledge-record.md.
-- Klantkennis mag in een kennisvoorstel (klantnaam in de titel, rollen in plaats van namen van mensen). Geen deelnemersgegevens of privézaken.
+- Komt er in ons gesprek een besluit, les of herbruikbare aanpak langs die nog niet in de Multi-Mind staat, stel dan aan het eind voor om er een kennisvoorstel van te maken. Schrijf dat voorstel in het formaat van organization-mind/skills/knowledge-push/templates/knowledge-record.md, zodat ik het in Claude Code kan vastleggen.
+- Geen klantnamen, deelnemersgegevens of privézaken in kennisvoorstellen.
+- Schrijf in het Nederlands, tenzij ik anders vraag.</code></pre>
+</div><div style="height:14px"></div><div class="snippet"><div class="snippet-bar"><span class="snippet-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="snippet-lang mono">Projectinstructie ChatGPT</span><button type="button" class="snippet-copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Kopieer</span></button></div>
+<pre><code>Je werkt voor Learning Heroes. Onze gedeelde kennis staat in de GitHub-repository learning-heroes-033/multi-mind, map organization-mind/. Begin bij organization-mind/INDEX.md en lees via de GitHub-app alleen wat je voor de vraag nodig hebt.
+
+- Gebruik die kennis als bron van waarheid voor ons aanbod, verhaal, tone of voice, design, didactiek en werkwijzen. Noem het bestand waar je iets vandaan haalt.
+- Staat iets er niet of staat er &quot;in te vullen&quot;, zeg dat dan en gok niet.
+- Komt er een besluit, les of herbruikbare aanpak langs die nog niet in de kennis staat, stel dan voor er een kennisvoorstel van te maken in het formaat van organization-mind/skills/knowledge-push/templates/knowledge-record.md. Dat voorstel leg ik vast via Claude Code.
+- Geen klantnamen, deelnemersgegevens of privézaken in kennisvoorstellen.
 - Schrijf in het Nederlands, tenzij ik anders vraag.</code></pre>
 </div></div></li>
-          <li class="lh-step lh-step-plain"><div class="lh-step-text"><h3>Kennis synchroniseren</h3><p>Claude leest de kennis pas opnieuw als je in het project bij de GitHub-bron op <b>Sync</b> klikt. Doe dat na elke review, of als Claude iets ouds zegt. ChatGPT en Claude Code lezen altijd de nieuwste versie.</p></div></li>
-          <li class="lh-step"><div class="lh-step-text"><h3>Kennis uit oude chats halen</h3><p>Eenmalig. Kies hoe grondig. <b>Simpel:</b> stel de vraag in een gewone chat, niet in het project, zodat Claude en ChatGPT je eerdere gesprekken gebruiken. <b>Grondig:</b> de deep scan, voor je belangrijkste chats. Plak hem aan het eind van die chat; hij loopt het hele gesprek door en levert een downloadbaar bestand met organisatiekennis, kennis per klant, persoonlijke punten en vertrouwelijke punten apart, die je zelf naloopt. Vertrouwelijke punten gaan alleen naar de Management Mind van de eigenaren. Hoe je die review doet, staat in <code>organization-mind/onboarding/deep-scan.md</code>. De resultaten loop je na in de migratiereview: <a href="research.html#migratiereview-kennis-uit-oude-chats">lees hoe die werkt</a>. Bewaar de antwoorden buiten GitHub; die gebruik je in de volgende stap.</p></div><div class="lh-step-code"><div class="vswitch-wrap scan-switch"><span class="mono">Soort scan</span><div class="vswitch" role="group" aria-label="Kies hoe grondig je kennis uit oude chats haalt"><button type="button" data-scan="simpel" aria-pressed="true">Simpel</button><button type="button" data-scan="grondig" aria-pressed="false">Grondig</button></div></div><div class="snippet" data-scan-panel="simpel"><div class="snippet-bar"><span class="snippet-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="snippet-lang mono">Vraag in een gewone chat</span><button type="button" class="snippet-copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Kopieer</span></button></div>
+          <li class="lh-step lh-step-plain"><div class="lh-step-text"><h3>Kennis synchroniseren</h3><p>Claude leest de kennis pas opnieuw als je in het project bij de GitHub-bron op <b>Sync</b> klikt. Doe dat na het weekbericht op vrijdag, of als Claude iets ouds zegt. ChatGPT en Claude Code lezen altijd de nieuwste versie.</p></div></li>
+          <li class="lh-step"><div class="lh-step-text"><h3>Kennis uit oude chats halen</h3><p>Eenmalig. Kies hoe grondig. <b>Simpel:</b> stel de vraag in een gewone chat, niet in het project, zodat Claude en ChatGPT je eerdere gesprekken gebruiken. <b>Grondig:</b> de deep scan, voor je belangrijkste chats. Plak hem aan het eind van die chat; hij loopt het hele gesprek door en levert één bestand in drie delen: organisatiekennis, gevoelige en klantkennis (voor de management-mind of <code>klanten/</code>), en je Personal Mind. Elk punt krijgt een label, en de prompt controleert zelf of het in het juiste deel staat. Alles over de deep scan staat ook op de <a href="migratie.html">migratiepagina</a>.</p></div><div class="lh-step-code"><div class="vswitch-wrap scan-switch"><span class="mono">Soort scan</span><div class="vswitch" role="group" aria-label="Kies hoe grondig je kennis uit oude chats haalt"><button type="button" data-scan="simpel" aria-pressed="true">Simpel</button><button type="button" data-scan="grondig" aria-pressed="false">Grondig</button></div></div><div class="snippet" data-scan-panel="simpel"><div class="snippet-bar"><span class="snippet-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="snippet-lang mono">Vraag in een gewone chat</span><button type="button" class="snippet-copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Kopieer</span></button></div>
 <pre><code>Vat alles samen wat je uit onze eerdere gesprekken weet over Learning Heroes. Gebruik deze kopjes en zet per punt hoe zeker je bent (zeker / waarschijnlijk / aanname):
 
 1. Aanbod: welke leertrajecten, voor wie, in welke vorm
@@ -720,9 +729,8 @@ gh api -X PUT orgs/Learning-Heroes-033/teams/eigenaren/memberships/&lt;login&gt;
 6. Didactiek: hoe we leertrajecten opbouwen
 7. Besluiten die we hebben genomen, met datum als je die weet
 8. Tools en platforms die we gebruiken
-9. Klanten: per klant wat we deden, afspraken en wat werkte (rollen in plaats van namen van mensen)
 
-Laat deelnemersgegevens, namen van mensen en privézaken weg. Laat ook vertrouwelijke managementzaken weg: gesprekken en afspraken tussen de eigenaren, personeelszaken, tarieven en contractafspraken. Verzin niets: laat een kopje leeg als je het niet weet.</code></pre>
+Laat klantnamen, deelnemersgegevens en privézaken weg. Verzin niets: laat een kopje leeg als je het niet weet.</code></pre>
 </div><div class="snippet scan-long" data-scan-panel="grondig" hidden><div class="snippet-bar"><span class="snippet-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="snippet-lang mono">Plak aan het eind van een oude chat</span><button type="button" class="snippet-copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Kopieer</span></button></div>
 <pre><code>Mandatory Full Conversation Deep Scan voor kennismigratie naar de Multi-Mind van Learning Heroes
 
@@ -742,9 +750,25 @@ Fase C — Knowledge Recovery
 Doe een tweede ronde gericht op wat makkelijk gemist wordt: dingen die ik vroeg te onthouden, zelf ontwikkelde werkwijzen, exacte aantallen, instellingen en bedragen, wat niet werkte, correcties op eerdere AI-antwoorden, tegenstrijdige of verouderde informatie (markeer als historisch, niet verwijderen) en onderwerpen die nog niet af zijn.
 
 Fase D — Consolidatie
-Maak één Markdown-bestand met vier delen.
+Maak één Markdown-bestand met drie delen. Learning Heroes heeft drie plekken voor kennis: de organisatie-mind (voor het hele team), de management-mind (gevoelig, alleen voor de eigenaren) en mijn eigen Personal Mind (alleen voor mij, in mijn eigen private repository). Elk deel hoort bij één van die plekken.
 
-Deel 1 — Organisatiekennis. Alleen wat duidelijk over de organisatie gaat. Verdeel over deze kopjes en zet bij elk punt hoe zeker het is (bevestigd / aanname / eerder AI-advies), met datum en context waar bekend:
+Vast regelformaat voor elk punt, in alle drie de delen. Eén punt per regel, nummer met de eerste letter van mijn voornaam, doorlopend over de drie delen:
+- [C-01] &lt;korte titel, 2 tot 6 woorden&gt; | Label: &lt;label&gt; | Kopje: &lt;kopje uit het deel&gt; | Zeker: bevestigd / aanname / eerder AI-advies | Datum: &lt;jjjj-mm-dd of onbekend&gt; | Beschrijving: &lt;het punt in 1 tot 3 zinnen, op zichzelf leesbaar&gt; | Citaten: &lt;de letterlijke tekst uit de chat waarop dit punt rust, onveranderd en niet samengevat, met wie het zei: Ik: &quot;...&quot; // AI: &quot;...&quot;. Meerdere stukken scheid je met //&gt; | Context: &lt;toelichting in eigen woorden: waar in de chat dit stond, eerdere of latere wendingen&gt; | Waarom: &lt;één zin waarom dit label&gt; | Opties: &lt;alleen bij TWIJFEL: de labels waartussen je twijfelt, bijvoorbeeld ORG / KLANT&gt;
+Gebruik het teken | nergens anders in een punt en houd elk punt op één regel. Een reviewtool leest deze regels automatisch en toont titel, beschrijving en, op verzoek, de letterlijke citaten en de context. Zo kan ik nagaan waar elk punt op gebaseerd is. Geef bij NIET-BEWAREN en bij gezondheid van anderen geen citaat: schrijf dan Citaten: (weggelaten). Een wachtwoord of code komt nooit in een citaat.
+
+Labels, precies één per punt:
+- ORG: organisatiekennis die het hele team mag lezen.
+- KLANT: zakelijke kennis over een klant of opdrachtgever: wat we maakten, werkwijze, wat werkte. Zonder namen van mensen bij de klant en zonder bedragen.
+- MANAGEMENT/geld, MANAGEMENT/mensen, MANAGEMENT/strategie, MANAGEMENT/klantrelaties, MANAGEMENT/contracten: organisatiekennis die gevoelig is. Geld: tarieven, omzet, marges, bedragen per klant. Mensen: samenwerking met freelancers en partners, en specifieke gevallen van deelnemers. Strategie: plannen die nog niet naar buiten mogen. Klantrelaties: onderhandelingen, pipeline, spanningen. Contracten: juridische en financiële afspraken.
+- TWIJFEL: je weet niet welke plek. Zet de labels waartussen je twijfelt in het veld Opties (bijvoorbeeld `Opties: ORG / KLANT`) en zeg in Waarom waarom je twijfelt. In de migratiereview kiest de persoon dan met één tik.
+- PERSOONLIJK/profiel, PERSOONLIJK/voorkeuren, PERSOONLIJK/werkwijzen, PERSOONLIJK/prive: over mij. Profiel: rol, expertise, focus. Voorkeuren: hoe ik wil werken. Werkwijzen: aanpakken die ik zelf ontwikkelde, met naam, wanneer en stappen. Prive: mijn eigen gezondheid en andere privézaken die ik wil bewaren.
+- NIET-BEWAREN: alleen voor wachtwoorden, toegangscodes en tokens, en gezondheidsinformatie over andere mensen. Schrijf alleen het onderwerp op, nooit de inhoud.
+
+Deelnemers van leertrajecten:
+- Lessen en patronen (bijvoorbeeld &quot;groepen haken af bij module 3&quot;) zijn ORG, zonder namen.
+- Een specifiek geval van een deelnemer is MANAGEMENT/mensen: zonder volledige naam (rol of initiaal, bijvoorbeeld &quot;deelnemer A, traject X&quot;) en zonder gezondheidsdetails.
+
+Deel 1 — Organisatiekennis: alle punten met ORG. Kopjes:
 1. Aanbod: leertrajecten, voor wie, in welke vorm
 2. Team en rollen (functies, geen privégegevens)
 3. Kernbegrippen en woorden met een vaste betekenis
@@ -754,16 +778,25 @@ Deel 1 — Organisatiekennis. Alleen wat duidelijk over de organisatie gaat. Ver
 7. Besluiten, met datum en argumenten
 8. Tools en platforms
 9. Overig dat voor de organisatie waardevol is
+Geen klantnamen, bedragen of namen van mensen buiten het team in deel 1.
 
-Deel 2 — Klanten. Zakelijke kennis over klanten en opdrachtgevers, met een kopje per klant (naam van de organisatie). Per klant: sector, wat we voor ze maakten of deden en wanneer, zakelijke afspraken en wensen, contactrollen, wat werkte en wat niet, besluiten met datum. Noem mensen bij de klant alleen met hun rol, nooit met naam of contactgegevens. Zet bij elk punt hoe zeker het is (bevestigd / aanname / eerder AI-advies). Laat bedragen, tarieven en intern materiaal van de klant weg; bedragen, tarieven en gevoelige afspraken horen in deel 4.
+Deel 2 — Gevoelig, klant of twijfel: alle punten met KLANT, MANAGEMENT/... of TWIJFEL. Kopje = de map (klanten, geld, mensen, strategie, klantrelaties, contracten) of &quot;twijfel&quot;. Jij beslist hier niet definitief. Twijfel je tussen deel 1 en MANAGEMENT, kies dan MANAGEMENT.
 
-Deel 3 — Persoonlijk of twijfel. Alles wat persoonlijk is, of waarvan je niet zeker weet of het over de organisatie of een klant gaat. Jij beslist hier niet; ik loop dit deel later zelf na. Zet elk punt als genummerde regel in dit vaste formaat:
-- [P-01] &lt;het punt&gt; | Label: PERSOONLIJK, KLANT of TWIJFEL | Waarom: &lt;één zin&gt; | Mogelijk voor kopje: &lt;nummer uit deel 1, klantnaam uit deel 2, of geen&gt; | Gevoelig: ja/nee (gegevens van deelnemers, namen of contactgegevens van mensen, gezondheid, geld, privézaken van anderen)
-Een klantnaam alleen maakt een punt niet gevoelig. Bij twijfel kies je TWIJFEL, niet PERSOONLIJK, en zet je het punt hier, niet in deel 1 of 2. Laat niets weg omdat het persoonlijk is. Vertrouwelijke managementzaken horen in deel 4, niet hier.
+Deel 3 — Personal Mind: alle punten met PERSOONLIJK/... en NIET-BEWAREN. Kopje = profiel, voorkeuren, werkwijzen, prive of niet bewaren. Is een voorkeur eigenlijk een afspraak die voor iedereen zou moeten gelden, zet hem dan als TWIJFEL in deel 2.
 
-Deel 4 — Vertrouwelijk. Alles wat alleen voor de eigenaren bedoeld is: managementgesprekken, afspraken tussen de eigenaren, strategie die nog niet gedeeld is, personeelszaken op hoofdlijnen (zonder gezondheid of privézaken), en gevoelige klantafspraken zoals tarieven, bedragen, contractafspraken, onderhandelingen en conflicten. Zet elk punt als genummerde regel in dit vaste formaat:
-- [V-01] &lt;het punt&gt; | Label: VERTROUWELIJK | Soort: gesprek, afspraak, klant of overig | Klant: &lt;naam van de organisatie of geen&gt; | Datum: &lt;als bekend&gt; | Zekerheid: bevestigd / aanname / eerder AI-advies
-Noem mensen bij klanten met hun rol. Gegevens van deelnemers, gezondheid en wachtwoorden laat je ook hier weg. Twijfel je tussen deel 3 en deel 4, kies dan deel 4.
+Laat niets weg omdat het gevoelig is: liever een label in deel 2 of 3 dan weg.
+
+Fase D2 — Automatische controle
+Loop vóór de audit elk punt nog eens langs en verplaats of herschrijf wat niet klopt:
+- ORG en KLANT mogen geen bedragen, namen van mensen buiten het team, namen van mensen bij klanten, onderhandelingen, plannen die nog niet extern zijn of iets persoonlijks bevatten. KLANT mag een klantnaam hebben, ORG niet. Gevonden: ander label, of herschrijf zonder het gevoelige deel en maak van dat deel een apart punt.
+- MANAGEMENT/mensen over een deelnemer mag geen volledige naam en geen gezondheidsdetails bevatten.
+- Deel 2 mag niets bevatten wat alleen over mij gaat: PERSOONLIJK.
+- Deel 3 mag geen organisatie- of klantkennis bevatten: ORG, KLANT of MANAGEMENT.
+- Wachtwoorden, codes, tokens en gezondheid van anderen: alleen het onderwerp, label NIET-BEWAREN.
+- Elk punt staat in het regelformaat, met precies één label uit de lijst.
+Sluit af met een Controlelog: per verplaatst of aangepast punt het nummer, oud en nieuw label, en waarom in één zin. Niets verplaatst? Schrijf dat dan.
+
+Zet daarna een Labeloverzicht: een tabel met per label het aantal punten en hun nummers, in deze volgorde: ORG, KLANT, MANAGEMENT/geld, MANAGEMENT/mensen, MANAGEMENT/strategie, MANAGEMENT/klantrelaties, MANAGEMENT/contracten, TWIJFEL, PERSOONLIJK/profiel, PERSOONLIJK/voorkeuren, PERSOONLIJK/werkwijzen, PERSOONLIJK/prive, NIET-BEWAREN. Elk punt staat in precies één rij.
 
 Verwijder duplicaten maar behoud unieke details. Markeer tegenstrijdigheden in plaats van zelf te kiezen. Citeer mijn oorspronkelijke instructies letterlijk waar dat kan. Er is geen maximale lengte. Verzin niets.
 
@@ -778,11 +811,25 @@ Geef het resultaat als downloadbaar Markdown-bestand met de naam &lt;jjjj-mm-dd&
 
 Begin direct met Fase A en doorloop daarna alle fasen.</code></pre>
 </div></div></li>
-          <li class="lh-step"><div class="lh-step-text"><h3>Uploaden naar de Multi-Mind</h3><p>Open claude.ai/code en kies <code>multi-mind</code>. Plak wat je wilt vastleggen, zoals de antwoorden uit de vorige stap of een voorstel uit een chat. Claude zet het in de inbox; dat gaat vanzelf.</p></div><div class="lh-step-code"><div class="snippet"><div class="snippet-bar"><span class="snippet-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="snippet-lang mono">Zeg tegen Claude Code</span><button type="button" class="snippet-copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Kopieer</span></button></div>
-<pre><code>Leg dit vast als kennisvoorstel:</code></pre>
+          <li class="lh-step"><div class="lh-step-text"><h3>Verzamelen en nalopen</h3><p>Maak een eigen project <b>Kennismigratie</b> in Claude of ChatGPT, niet gedeeld, en plak deze instructie. Upload daar je deep-scan-bestanden en zeg &ldquo;maak de review&rdquo;. Loop de bestanden daarna na in de <a href="migratie.html#tool">migratiereview</a>: per bestand en per label, ook op je telefoon. Bij twijfel kies je met één tik.</p></div><div class="lh-step-code"><div class="snippet"><div class="snippet-bar"><span class="snippet-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="snippet-lang mono">Instructie migratieproject</span><button type="button" class="snippet-copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Kopieer</span></button></div>
+<pre><code>Dit project is mijn kennismigratie naar de Multi-Mind van Learning Heroes. Ik upload hier deep-scan-bestanden, één per oude chat. Elk punt staat op één regel: - [C-01] korte titel | Label: ... | Kopje: ... | Zeker: ... | Datum: ... | Beschrijving: ... | Citaten: ... | Context: ... | Waarom: ... | Opties: ... (alleen bij TWIJFEL)
+
+Als ik bestanden upload:
+- Bevestig per bestand hoeveel punten erin staan per label. Verander niets aan de bestanden.
+- Meld regels die niet in het vaste formaat staan of een label hebben dat niet in de lijst staat (ORG, KLANT, MANAGEMENT/geld, /mensen, /strategie, /klantrelaties, /contracten, TWIJFEL, PERSOONLIJK/profiel, /voorkeuren, /werkwijzen, /prive, NIET-BEWAREN).
+
+Als ik zeg &quot;maak de review&quot;:
+- Geef per bestand een los downloadbaar Markdown-bestand met dezelfde naam en alleen de regels in het vaste formaat, gecontroleerd en zo nodig hersteld. Ontbreekt een korte titel, beschrijving, context of citaat, vul die dan aan uit het bestand zelf; verzin niets en vat citaten niet samen. Bij NIET-BEWAREN en gezondheid van anderen blijft het citaat (weggelaten). Houd per bestand de nummers zoals ze zijn.
+- Controleer elk punt op de regels: geen bedragen, namen van mensen buiten het team of persoonlijke zaken onder ORG of KLANT; een deelnemer onder MANAGEMENT/mensen zonder volledige naam en zonder gezondheidsdetails; wachtwoorden, codes en gezondheid van anderen alleen als onderwerp onder NIET-BEWAREN. Zet bij een herstelde regel aan het eind: | Hersteld: &lt;wat en waarom&gt;.
+- Zeg daarna: &quot;Open de migratiereview, kies deze bestanden en loop ze per bestand na.&quot;
+
+Verzin niets en voeg geen punten samen over bestanden heen.</code></pre>
 </div></div></li>
-          <li class="lh-step lh-step-plain"><div class="lh-step-text"><h3>Kennis vanzelf laten bijhouden</h3><p>Je hoeft niet zelf te onthouden wat belangrijk is. Door de projectinstructie stelt Claude aan het eind van een gesprek zelf een kennisvoorstel voor als er een besluit of les langskwam. Neem dat over in claude.ai/code zoals in stap 5.</p></div></li>
-          <li class="lh-step lh-step-plain"><div class="lh-step-text"><h3>Kennisreviews</h3><p>Elke vrijdag een half uur: de eigenaren lopen samen de voorstellen in de inbox door en beslissen wat waar is. Claude verwerkt het, daarna klikt iedereen op Sync. Binnenkort komt hier een overzicht met wat er per review is veranderd.</p></div></li>
+          <li class="lh-step"><div class="lh-step-text"><h3>Vastleggen in de Multi-Mind</h3><p>Open claude.ai/code met <code>multi-mind</code>, <code>management-mind</code> en je eigen <code>personal-mind</code>. Plak het resultaat uit de migratiereview en geef deze opdracht. Claude controleert alles opnieuw en opent drie PR&#x27;s die vanzelf mergen. Voor een los voorstel uit een gewone chat zeg je: &ldquo;doe een knowledge push&rdquo;.</p></div><div class="lh-step-code"><div class="snippet"><div class="snippet-bar"><span class="snippet-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="snippet-lang mono">Zeg tegen Claude Code</span><button type="button" class="snippet-copy" data-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Kopieer</span></button></div>
+<pre><code>Leg deze migratie vast volgens organization-mind/workflows/kennis-indelen.md.</code></pre>
+</div></div></li>
+          <li class="lh-step lh-step-plain"><div class="lh-step-text"><h3>Kennis vanzelf laten bijhouden</h3><p>Je hoeft niet zelf te onthouden wat belangrijk is. Door de projectinstructie stelt Claude aan het eind van een gesprek zelf een kennisvoorstel voor als er een besluit of les langskwam. Leg dat vast in claude.ai/code zoals in de vorige stap.</p></div></li>
+          <li class="lh-step lh-step-plain"><div class="lh-step-text"><h3>De wekelijkse Kennisreview</h3><p>Er is geen reviewvergadering. Elke vrijdag om 15.00 uur verwerkt Claude automatisch alles wat die week in de inbox kwam, in de organisatie- en de management-mind, en stuurt een weekbericht: per thema wat er nieuw is, door wie en waarom, met links naar de details. Klopt iets niet, dan draai je het terug met één zin in claude.ai/code. Klik daarna op Sync in je Claude-project. Je Personal Mind komt in geen enkel bericht.</p></div></li>
       </ol>
       </div>
     </div>
@@ -798,7 +845,7 @@ Begin direct met Fase A en doorloop daarna alle fasen.</code></pre>
       <div class="lh-scroll"><table class="lh-roles">
         <thead><tr><th>Rol</th><th>Wie</th><th>Wat er met een kennis-PR gebeurt</th></tr></thead>
         <tbody>
-          <tr><td><b>Eigenaren</b></td><td>De twee eigenaren</td><td>Mergen direct, overal: ook <code>identiteit/</code> (verhaal en toon). Verwerken de inbox in de wekelijkse review.</td></tr>
+          <tr><td><b>Eigenaren</b></td><td>De twee eigenaren</td><td>Mergen direct, overal: ook <code>identiteit/</code> (verhaal en toon). Krijgen elke vrijdag het weekbericht van de Kennisreview.</td></tr>
           <tr><td><b>Design</b></td><td>De designer en eventueel meer ontwerpers</td><td>Wijzigingen in <code>design/</code> (visuele identiteit, ontwerpafspraken) mergen direct. Bij <code>identiteit/</code> stelt design voor.</td></tr>
           <tr><td><b>Techniek</b></td><td>De developers</td><td>Wijzigingen in <code>techniek/</code> (development, platforms) mergen direct. Daarbuiten stellen ze voor.</td></tr>
           <tr><td><b>Medewerkers</b></td><td>Iedereen met schrijfrechten</td><td>Een voorstel in <code>inbox/</code> merget direct. Een wijziging in goedgekeurde kennis wacht met het label <code>wacht-op-eigenaar</code>.</td></tr>
@@ -815,14 +862,14 @@ Begin direct met Fase A en doorloop daarna alle fasen.</code></pre>
         <p>Een extra onderdeel van de starterset: <code>organization-mind/onboarding/</code>. De checklist om nieuwe mensen aan te sluiten op de Multi&#8209;Mind, zonder voorbereiding vooraf. De beheerder doet het technische werk, de nieuwe persoon klikt alleen. <a href="#bestanden">Lees de bestanden hieronder</a>.</p>
       </div>
       <div class="routes">
-        <div class="level"><h3>Kennisdeler</h3><p>Voor wie kennis gebruikt en aanvult, zoals de eigenaren. De meeste mensen. Geen lokale map nodig.</p><ul><li>Nodig: GitHub-account, Claude, eventueel ChatGPT</li><li>Lezen: Claude- en ChatGPT-project, gekoppeld aan GitHub</li><li>Vastleggen: Claude Code op het web (claude.ai/code), dat een PR naar de inbox opent</li><li>Bijwerken: Sync in het Claude-project na elke review</li></ul></div>
+        <div class="level"><h3>Kennisdeler</h3><p>Voor wie kennis gebruikt en aanvult, zoals de eigenaren. De meeste mensen. Geen lokale map nodig.</p><ul><li>Nodig: GitHub-account, Claude, eventueel ChatGPT</li><li>Lezen: Claude- en ChatGPT-project, gekoppeld aan GitHub</li><li>Vastleggen: Claude Code op het web (claude.ai/code), dat een PR naar de inbox opent</li><li>Bijwerken: Sync in het Claude-project na het weekbericht</li></ul></div>
         <div class="level"><h3>Bouwer</h3><p>Voor wie met Claude Code bouwt, ontwerpt of de Multi&#8209;Mind beheert. Werkt ook lokaal.</p><ul><li>Nodig: daarnaast Claude Code, git en de GitHub CLI</li><li>Een clone van <code>multi-mind</code> in een map naar keuze</li><li>Hooks met <code>install.sh --root &lt;map&gt;</code> halen bij elke start de nieuwste versie op</li><li>Vastleggen: lokaal met <code>/k-push</code></li></ul></div>
       </div>
       <div class="phases">
-        <div class="level"><small>Fase 1 · 20 min</small><h3>Accounts en toegang</h3><p>Exports starten, GitHub-accounts en uitnodigingen, logins in het rollenbestand, GitHub koppelen in Claude en ChatGPT.</p></div>
-        <div class="level"><small>Fase 2 · 25 min</small><h3>Projecten inrichten</h3><p>Claude-project en ChatGPT-project met de instructie om te plakken, en Claude Code op het web voor vastleggen.</p></div>
-        <div class="level"><small>Fase 3 · 30 tot 45 min</small><h3>Kennis ophalen</h3><p>Een vaste vraag in Claude en ChatGPT over wat ze al weten, of een deep scan per belangrijke chat. Daarna samen de voorstellen voor de eerste kennis doorlopen.</p></div>
-        <div class="level"><small>Fase 4 · 10 min</small><h3>Afspraken en afronden</h3><p>De eerste PR mergen, Sync klikken, en de wekelijkse review afspreken.</p></div>
+        <div class="level"><small>Fase 1 · 20 min</small><h3>Accounts en toegang</h3><p>Exports starten, GitHub-accounts en uitnodigingen, logins in het rollenbestand, een eigen <code>personal-mind</code>, Watch voor het weekbericht, GitHub koppelen in Claude en ChatGPT.</p></div>
+        <div class="level"><small>Fase 2 · 25 min</small><h3>Projecten inrichten</h3><p>Claude-project en ChatGPT-project met de instructie om te plakken, je Personal Mind erbij, een migratieproject, en Claude Code op het web voor vastleggen.</p></div>
+        <div class="level"><small>Fase 3 · 30 tot 45 min</small><h3>Kennis ophalen</h3><p>Een vaste vraag in Claude en ChatGPT over wat ze al weten, of een deep scan per belangrijke chat, nagelopen in de <a href="migratie.html">migratiereview</a>. Daarna samen de voorstellen voor de eerste kennis doorlopen.</p></div>
+        <div class="level"><small>Fase 4 · 10 min</small><h3>Afspraken en afronden</h3><p>De eerste PR mergen, Sync klikken, en uitleggen hoe het weekbericht op vrijdag om 15.00 uur werkt.</p></div>
       </div>
       <p class="st-foot">Wat met alleen projecten niet kan: zelf naar GitHub schrijven. Daarvoor is Claude Code nodig, op het web of lokaal. Een Claude-project haalt wijzigingen pas op na <b>Sync</b>.</p>
     </div>
