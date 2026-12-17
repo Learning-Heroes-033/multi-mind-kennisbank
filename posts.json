@@ -76,7 +76,7 @@
       "slug": "migratiereview-kennis-uit-oude-chats",
       "titel": "De migratiereview: kennis uit oude chats nalopen voordat die vastligt",
       "datum": "2026-12-17",
-      "tijd": "",
+      "tijd": "12:00",
       "bijgewerkt": "2026-12-17",
       "themas": [
         "context-engineering",
@@ -87,7 +87,7 @@
       "bron": "",
       "status": "lopend",
       "outdated": "",
-      "leestijd": 6,
+      "leestijd": 7,
       "tools": [
         "github",
         "chatgpt"
