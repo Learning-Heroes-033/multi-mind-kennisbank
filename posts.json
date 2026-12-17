@@ -76,7 +76,7 @@
       "slug": "migratiereview-kennis-uit-oude-chats",
       "titel": "De migratiereview: kennis uit oude chats nalopen voordat die vastligt",
       "datum": "2026-12-17",
-      "tijd": "",
+      "tijd": "12:00",
       "bijgewerkt": "2026-12-17",
       "themas": [
         "context-engineering",
@@ -86,7 +86,7 @@
       "samenvatting": "Een deep scan haalt per oude chat alle kennis boven, met één label per punt. De migratiereview is een kleine pagina in je browser waarin je die punten naloopt en goedkeurt, voordat Claude Code ze in de organisatie-mind, de management-mind of je eigen Personal Mind zet.",
       "bron": "",
       "status": "lopend",
-      "leestijd": 6,
+      "leestijd": 7,
       "tools": [
         "github",
         "chatgpt"
