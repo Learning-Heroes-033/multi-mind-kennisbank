@@ -32,7 +32,7 @@ Gedeeld als claude.ai-artifact (`97a6be72-3665-40ed-bf5c-4f4df4c8b4f3`), zodat d
 
 ## Pagina's
 
-- Vijf tabs: `index.html` (Overzicht voor Learning Heroes: hackathon, acht thema's met modal, meerwaarde per thema, pilot), `research.html` (artikelen, slides, instructies; laadt `posts.json`), `skills.html` (neutrale kopie van `../skills/index.html`), `starter.html` (Starterset) en `roadmap.html` (AI-roadmap, alleen het profiel van Learning Heroes).
+- Vijf tabs: `index.html` (Overzicht voor Learning Heroes: momenten (#momenten, herbruikbaar), acht thema's met modal, meerwaarde), `research.html` (artikelen, slides, instructies; laadt `posts.json`), `skills.html` (neutrale kopie van `../skills/index.html`), `starter.html` (Starterset) en `roadmap.html` (AI-roadmap, alleen het profiel van Learning Heroes).
 - `roadmap.html` en `roadmap-data.js` komen uit de bronrepo (daar leidt `build.py` de data af van `../ai-roadmap/`). Hier ontbreekt die map, dus `build.py` slaat de roadmap over: neem een nieuwe versie over uit `shareable/` van de bronrepo. Hier wijzen `promptBron` en `RAW_PATH` naar deze repo (`instructies/`, `posts/`).
 - `starter.html` toont hier alleen de Learning Heroes-variant (Lars, 16 december 2026): geen variantschakelaar en geen algemene blokken. De bronrepo houdt beide varianten. Haal bij het overnemen van een nieuwe `starter.html` de `data-only="algemeen"`-blokken, de `vswitch-wrap` en de navigatielink naar `#ophalen` weg, en laat `setVariant('lh')` vast staan. `starter/multi-mind/` en `starter.json` blijven staan als basis voor de Learning Heroes-variant.
 - Links tussen de pagina's zijn relatief (`research.html#slug`, `research.html#slides-deck/nr`), zodat ze ook in de artifact werken.
