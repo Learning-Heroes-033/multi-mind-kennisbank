@@ -434,6 +434,20 @@ html.sw-compact .switch .sw-menu a[aria-current="page"] { background: var(--esp)
 }
 .instr-kicker > .mono { background: var(--esp); color: var(--foam); }
 @media (max-width: 960px) { .switch a.sw-migratie:not([aria-current]) { display: none; } }
+/* Mobiel menu: paginatabs in het uitklapmenu (17 december 2026) */
+.nav .nav-links li.mnav, .menu-btn .mnav-burger { display: none; }
+@media (max-width: 960px) {
+  .nav .switch { display: none; }
+  .nav-right { margin-left: auto; }
+  .menu-btn .mnav-burger { display: block; }
+  .menu-btn > svg:not(.mnav-burger):not(.chev) { display: none; }
+  .nav .nav-links::before { content: none; }
+  .nav .nav-links li.mnav { display: block; counter-increment: none; }
+  .nav .nav-links li.mnav-h { padding: 10px 12px 6px; font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .nav .nav-links li.mnav a::before { content: none; }
+  .nav .nav-links li.mnav a[aria-current="page"] { background: var(--esp); color: var(--cream); }
+  .nav .nav-links li.mnav-sep { height: 1px; background: var(--line); margin: 8px 4px; padding: 0; }
+}
 </style>
 </head>
 <body>
@@ -930,6 +944,20 @@ if (/github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) document.q
   document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
   fit(); addEventListener('resize', fit); if (document.fonts) document.fonts.ready.then(fit);
 })();
+</script>
+<script>
+  // Mobiel menu: zet de paginatabs boven "Op deze pagina" in het uitklapmenu
+  (() => {
+    const sw = document.querySelector('.nav .switch'), list = document.getElementById('nav-links'), btn = document.querySelector('.pnav .menu-btn');
+    if (!sw || !list || !btn || list.querySelector('.mnav')) return;
+    btn.insertAdjacentHTML('afterbegin', '<svg class="mnav-burger" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>');
+    const items = ['<li class="mnav mnav-h">Pagina\'s</li>'];
+    sw.querySelectorAll('a').forEach(a => items.push(`<li class="mnav"><a href="${a.getAttribute('href')}"${a.getAttribute('aria-current') ? ' aria-current="page"' : ''}>${a.textContent}</a></li>`));
+    if (list.querySelector('li:not(.mnav)')) items.push('<li class="mnav mnav-sep" aria-hidden="true"></li><li class="mnav mnav-h">Op deze pagina</li>');
+    list.insertAdjacentHTML('afterbegin', items.join(''));
+    const label = () => btn.setAttribute('aria-label', matchMedia('(max-width: 960px)').matches ? 'Menu' : 'Op deze pagina');
+    label(); matchMedia('(max-width: 960px)').addEventListener('change', label);
+  })();
 </script>
 </body>
 </html>
