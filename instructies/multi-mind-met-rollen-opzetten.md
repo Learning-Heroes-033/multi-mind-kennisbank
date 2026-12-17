@@ -7,6 +7,7 @@ artikel: rollen-in-de-multi-mind
 duur: 60 min, plus een gesprek met de eigenaren
 nodig: Een GitHub-organisatie met beheerrechten, De openbare starterset, Claude Code, GitHub CLI
 tools: github
+outdated: Gaat uit van een wekelijkse reviewvergadering; nu synchroniseert kennis automatisch en is er de wekelijkse Kennisreview. Vier lagen in plaats van drie.
 ---
 
 ## Leg de rollen vast met de eigenaren

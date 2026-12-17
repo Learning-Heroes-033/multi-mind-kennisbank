@@ -7,6 +7,7 @@ artikel: kennisflow-pull-push-review
 duur: 20 min
 nodig: Een Multi-Mind met de skill knowledge-review, Minstens één voorstel in de inbox, Claude Code
 tools: github
+outdated: Geschreven als oefening voor de wekelijkse reviewvergadering, die is vervangen door automatische synchronisatie en de wekelijkse Kennisreview.
 ---
 
 ## Kies het voorstel

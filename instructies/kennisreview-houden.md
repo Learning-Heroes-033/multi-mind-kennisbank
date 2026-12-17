@@ -7,6 +7,7 @@ artikel: kennisflow-pull-push-review
 duur: 30 min per week, 15 min voor de inrichting
 nodig: Een Multi-Mind met de skill knowledge-review, Minstens één voorstel in de inbox, Claude Code, GitHub CLI
 tools: github
+outdated: De wekelijkse reviewvergadering van 30 minuten is vervangen door automatische synchronisatie en de wekelijkse Kennisreview (overzicht per thema).
 ---
 
 ## Kies wie de review houdt

@@ -6,6 +6,7 @@ themas: context-engineering, samenwerken, mcp-skills-hooks
 samenvatting: Drie afzonderlijke Minds, een minimale mappenstructuur en één gedeeld protocol, zodat iedereen individueel met AI werkt maar het team samen kennis opbouwt.
 status: lopend
 tools: github, vscode
+outdated: Beschrijft drie lagen; er zijn er nu vier (met de Management Mind), en de Personal Mind staat in een eigen privé GitHub-account in plaats van alleen lokaal.
 ---
 
 ## Het idee

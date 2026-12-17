@@ -6,6 +6,7 @@ themas: context-engineering, mcp-skills-hooks
 samenvatting: Je eigen werkvoorkeuren staan lokaal op je computer. Jij bepaalt per sessie wat een AI mag lezen, en één keer per week voeg je nieuwe persoonlijke inzichten samen tot één actueel verhaal.
 status: lopend
 tools: github, chatgpt
+outdated: De Personal Mind staat nu in een eigen privé GitHub-account, niet alleen lokaal.
 ---
 **Kan een gewone chat je Personal Mind lezen?** Nee. De ingevulde map staat op je eigen computer. Ook een ChatGPT- of Claude-chat op dezelfde laptop ziet die bestanden pas als je ze zelf deelt.
 

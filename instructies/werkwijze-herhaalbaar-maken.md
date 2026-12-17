@@ -7,6 +7,7 @@ artikel: rollen-in-de-multi-mind
 duur: 1 uur overleg, plus een proef van een week
 nodig: Minstens twee aangesloten projecten of teams, Een paar weken wekelijkse reviews, De eigenaren
 tools: github
+outdated: Meet succes aan de wekelijkse reviewvergadering, die is vervangen door automatische synchronisatie en de wekelijkse Kennisreview.
 ---
 
 ## Loop de checklist na

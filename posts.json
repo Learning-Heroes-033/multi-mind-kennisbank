@@ -86,6 +86,7 @@
       "samenvatting": "Een deep scan haalt per oude chat alle kennis boven, met één label per punt. De migratiereview is een kleine pagina in je browser waarin je die punten naloopt en goedkeurt, voordat Claude Code ze in de organisatie-mind, de management-mind of je eigen Personal Mind zet.",
       "bron": "",
       "status": "lopend",
+      "outdated": "",
       "leestijd": 7,
       "tools": [
         "github",
@@ -105,6 +106,7 @@
       "samenvatting": "Het verschil tussen een persoonlijk account en een organisatie, wat de plannen Free, Team en Enterprise kosten, en de voor- en nadelen per keuze. Om aan collega's uit te leggen waarom gedeelde kennis in een organisatie hoort.",
       "bron": "",
       "status": "afgerond",
+      "outdated": "",
       "leestijd": 4,
       "tools": [
         "github"
@@ -124,6 +126,7 @@
       "samenvatting": "De hele kennisflow van een gedeeld AI-geheugen in zes stappen, plus wat je toevoegt als niet iedereen in een organisatie bepaalt wat waar is: eigenaren, domeinen en bijdragers.",
       "bron": "",
       "status": "lopend",
+      "outdated": "Gaat uit van drie lagen, een lokale Personal Mind en een wekelijkse reviewvergadering van 30 minuten. Nu: vier lagen, automatische synchronisatie en de wekelijkse Kennisreview.",
       "leestijd": 7,
       "tools": [
         "github"
@@ -143,6 +146,7 @@
       "samenvatting": "Drie korte opdrachten, k-pull, k-push en k-push-deep, werken in Claude Code, Codex, ChatGPT- en Claude-projecten en zelfs in een losse chat op je telefoon. Zo blijft de gedeelde kennis de bron, waar je ook werkt.",
       "bron": "",
       "status": "lopend",
+      "outdated": "",
       "leestijd": 2,
       "tools": [
         "github",
@@ -163,6 +167,7 @@
       "samenvatting": "Hooks in Claude Code halen bij elke start de nieuwste gedeelde kennis op en laten de AI tijdens het werk conceptvoorstellen schrijven. Indienen en reviewen blijft een bewuste stap van het team.",
       "bron": "",
       "status": "lopend",
+      "outdated": "",
       "leestijd": 2,
       "tools": [
         "github"
@@ -181,6 +186,7 @@
       "samenvatting": "Je eigen werkvoorkeuren staan lokaal op je computer. Jij bepaalt per sessie wat een AI mag lezen, en één keer per week voeg je nieuwe persoonlijke inzichten samen tot één actueel verhaal.",
       "bron": "",
       "status": "lopend",
+      "outdated": "De Personal Mind staat nu in een eigen privé GitHub-account, niet alleen lokaal.",
       "leestijd": 2,
       "tools": [
         "github",
@@ -200,6 +206,7 @@
       "samenvatting": "Werk je voor meer dan één organisatie, dan houd je één Personal Mind en geef je elke organisatie haar eigen Organizational en Project Minds. Context, eigenaarschap en toegang blijven zo per organisatie gescheiden.",
       "bron": "",
       "status": "lopend",
+      "outdated": "De Personal Mind staat nu in een eigen privé GitHub-account, niet alleen lokaal, en er is een vierde laag (Management Mind).",
       "leestijd": 2,
       "tools": [
         "github",
@@ -221,6 +228,7 @@
       "samenvatting": "Hoe Claude, ChatGPT, Codex en Copilot dezelfde gevalideerde kennis gebruiken, en hoe AI-sessies via één repository met elkaar communiceren in plaats van rechtstreeks.",
       "bron": "",
       "status": "lopend",
+      "outdated": "",
       "leestijd": 4,
       "tools": [
         "chatgpt",
@@ -242,6 +250,7 @@
       "samenvatting": "Waarom een team met AI een gedeeld geheugen nodig heeft, wat erin staat en hoe je het samen opbouwt: ophalen, werken, voorstellen, valideren en hergebruiken.",
       "bron": "",
       "status": "lopend",
+      "outdated": "Het onderhoud via een wekelijks reviewmoment van 30 minuten is vervangen door automatische synchronisatie en de wekelijkse Kennisreview.",
       "leestijd": 3,
       "tools": [
         "github",
@@ -262,6 +271,7 @@
       "samenvatting": "Branches en pull requests als vaste route voor elke wijziging, kennis die automatisch merget en code die een mens bewust beoordeelt, en wat je verder kunt automatiseren.",
       "bron": "",
       "status": "lopend",
+      "outdated": "",
       "leestijd": 3,
       "tools": [
         "github",
@@ -283,6 +293,7 @@
       "samenvatting": "Het ritme waarmee kennis uit losse AI-sessies in de gedeelde waarheid terechtkomt: ophalen bij de start, concepten tijdens het werk, één push per dag en een wekelijkse review van 30 minuten.",
       "bron": "",
       "status": "lopend",
+      "outdated": "De wekelijkse reviewvergadering van 30 minuten is vervangen door automatische synchronisatie en de wekelijkse Kennisreview (overzicht per thema).",
       "leestijd": 3,
       "tools": [
         "github"
@@ -302,6 +313,7 @@
       "samenvatting": "Drie afzonderlijke Minds, een minimale mappenstructuur en één gedeeld protocol, zodat iedereen individueel met AI werkt maar het team samen kennis opbouwt.",
       "bron": "",
       "status": "lopend",
+      "outdated": "Beschrijft drie lagen; er zijn er nu vier (met de Management Mind), en de Personal Mind staat in een eigen privé GitHub-account in plaats van alleen lokaal.",
       "leestijd": 5,
       "tools": [
         "github",
@@ -325,6 +337,7 @@
       ],
       "samenvatting": "Twee dagen AI-hackathon met Mike: van losse AI-gesprekken naar één gedeelde bron van kennis. De Multi-Mind stap voor stap opgebouwd, de kennisflow van pull tot review, en wat het kan betekenen voor een team.",
       "artikel": "",
+      "outdated": "Dit deck is niet meer actueel en wordt heringericht of geschrapt.",
       "slides": 28,
       "tools": [
         "chatgpt",
@@ -347,6 +360,7 @@
       ],
       "samenvatting": "De kern om samen doorheen te lopen: waarom een gedeeld geheugen, hoe drie Minds samenkomen, hoe meerdere AI-tools één waarheid delen en hoe GitHub dat bijhoudt.",
       "artikel": "gedeeld-kennisgeheugen",
+      "outdated": "Dit deck is niet meer actueel (onder meer drie in plaats van vier lagen) en wordt heringericht of geschrapt.",
       "slides": 12,
       "tools": [
         "github",
@@ -368,6 +382,7 @@
       ],
       "samenvatting": "Kies één lopend project dat als eerste een eigen Project Mind krijgt, met criteria per teamgrootte en toegangsniveau, en zet de projectrepository klaar vanuit de template.",
       "artikel": "multi-mind-architectuur",
+      "outdated": "",
       "duur": "30 min overleg, 30 min inrichten",
       "nodig": [
         "Een werkende Multi-Mind met goedgekeurde algemene kennis",
@@ -393,6 +408,7 @@
       ],
       "samenvatting": "Claude Code haalt bij elke start de nieuwste Multi-Mind op (automatisch ophalen) en zet tijdens het werk zelf conceptvoorstellen klaar (voorstellen tijdens het werk), zodat je alleen nog /k-push doet. Per persoon, lokaal, en de hooks pushen nooit zelf.",
       "artikel": "kennisflow-automatiseren",
+      "outdated": "",
       "duur": "15 min per persoon",
       "nodig": [
         "Een Multi-Mind uit de starterset",
@@ -419,6 +435,7 @@
       ],
       "samenvatting": "Begin hier als je met een nieuw Claude-account of in een nieuwe organisatie een Multi-Mind wilt neerzetten. Je haalt de openbare starterset op, kiest je profiel en laat Claude de roadmap doorlopen tot de kennisbron staat.",
       "artikel": "multi-mind-architectuur",
+      "outdated": "Bouwt drie lagen met een lokale Personal Mind en een vast reviewmoment; nu zijn er vier lagen, automatische synchronisatie en de wekelijkse Kennisreview.",
       "duur": "2 tot 3 uur, verspreid over een paar dagen",
       "nodig": [
         "Een computer met Terminal",
@@ -445,6 +462,7 @@
       ],
       "samenvatting": "Maak van een werkwijze die al overdraagbaar is een skill in de gedeelde kennis, zodat Claude de taak herhaalbaar uitvoert, ook voor iemand die er de eerste keer niet bij was.",
       "artikel": "kennis-vanuit-elke-ai-tool",
+      "outdated": "",
       "duur": "45 min",
       "nodig": [
         "Een werkinstructie die één keer is uitgevoerd en gereviewd",
@@ -468,6 +486,7 @@
       ],
       "samenvatting": "Test of een collega in een andere AI-tool (bijvoorbeeld ChatGPT of Codex naast Claude) dezelfde gevalideerde projectkennis ophaalt, met dezelfde vraag en een vergelijking van de antwoorden.",
       "artikel": "een-waarheid-meerdere-ais",
+      "outdated": "",
       "duur": "30 min",
       "nodig": [
         "Een werkende Project Mind",
@@ -493,6 +512,7 @@
       ],
       "samenvatting": "Laat een collega een terugkerende taak uitvoeren met de projectinstructies en laat een ander het resultaat reviewen met dezelfde instructies. Zo zie je of de werkwijze overdraagbaar is.",
       "artikel": "kennisflow-pull-push-review",
+      "outdated": "",
       "duur": "1 uur, verdeeld over twee mensen",
       "nodig": [
         "Een werkende Project Mind",
@@ -516,6 +536,7 @@
       ],
       "samenvatting": "Verwerk één voorstel uit de inbox in de goedgekeurde kennis, als oefening voor de wekelijkse review. Samenvoegen tot één leesbaar verhaal, zonder context te verliezen, en het origineel archiveren.",
       "artikel": "kennisflow-pull-push-review",
+      "outdated": "Geschreven als oefening voor de wekelijkse reviewvergadering, die is vervangen door automatische synchronisatie en de wekelijkse Kennisreview.",
       "duur": "20 min",
       "nodig": [
         "Een Multi-Mind met de skill knowledge-review",
@@ -539,6 +560,7 @@
       ],
       "samenvatting": "Loop met de eigenaren na of eigenaarschap, workflow en onboarding los van het eerste project overeind blijven, met een checklist en een proef met een nieuwe collega of een nieuw project.",
       "artikel": "rollen-in-de-multi-mind",
+      "outdated": "Meet succes aan de wekelijkse reviewvergadering, die is vervangen door automatische synchronisatie en de wekelijkse Kennisreview.",
       "duur": "1 uur overleg, plus een proef van een week",
       "nodig": [
         "Minstens twee aangesloten projecten of teams",
@@ -563,6 +585,7 @@
       ],
       "samenvatting": "Zet gevoelige kennis, zoals HR of klantafspraken, in een eigen repository met eigen rechten, zodat een AI-sessie die kennis alleen ziet bij mensen die er toegang toe hebben. Met goedgekeurde AI-tools en een test met twee accounts.",
       "artikel": "rollen-in-de-multi-mind",
+      "outdated": "",
       "duur": "45 min per afgeschermde bron",
       "nodig": [
         "Strenge toegang ingericht in GitHub",
@@ -587,6 +610,7 @@
       ],
       "samenvatting": "Kies het juiste GitHub-plan, maak een organisatie met veilige standaardinstellingen en een private kennisrepository, en geef de juiste mensen toegang. Met keuzes per teamgrootte en toegangsniveau.",
       "artikel": "github-account-of-organisatie",
+      "outdated": "",
       "duur": "30 min, bij een grote organisatie plus afstemming met IT",
       "nodig": [
         "Een eigen GitHub-account",
@@ -611,6 +635,7 @@
       ],
       "samenvatting": "Voor organisaties met veel toegangseisen: lezen, voorstellen, goedkeuren en beheren als losse rechten, een team per rol, goedkeuring per domein met code owners, en een controle met een testaccount.",
       "artikel": "rollen-in-de-multi-mind",
+      "outdated": "",
       "duur": "60 min, plus een gesprek met de eigenaren en IT",
       "nodig": [
         "GitHub Team of Enterprise",
@@ -637,6 +662,7 @@
       ],
       "samenvatting": "Zet een vast reviewmoment neer en verwerk de voorstellen uit de inbox in de goedgekeurde kennis, als één pull request. Met de verschillen voor lichte, gemiddelde en strenge toegang, en goedkeuring per domein.",
       "artikel": "kennisflow-pull-push-review",
+      "outdated": "De wekelijkse reviewvergadering van 30 minuten is vervangen door automatische synchronisatie en de wekelijkse Kennisreview (overzicht per thema).",
       "duur": "30 min per week, 15 min voor de inrichting",
       "nodig": [
         "Een Multi-Mind met de skill knowledge-review",
@@ -662,6 +688,7 @@
       ],
       "samenvatting": "Voor grote organisaties: rol de werkwijze team voor team uit, met een ambassadeur per team, een eigen Project Mind en een vaste checklist, zodat elk volgend team sneller zelfstandig werkt.",
       "artikel": "rollen-in-de-multi-mind",
+      "outdated": "Verwijst naar de wekelijkse reviewvergadering, die is vervangen door automatische synchronisatie en de wekelijkse Kennisreview.",
       "duur": "2 weken per team, waarvan 2 uur samen",
       "nodig": [
         "Een werkende kennisronde in het pilotteam",
@@ -688,6 +715,7 @@
       ],
       "samenvatting": "Een kennisrepository voor een nieuwe organisatie, met eigenaren, domeinen en bijdragers, waarin kennis van eigenaren direct merget en voorstellen van bijdragers op een eigenaar wachten.",
       "artikel": "rollen-in-de-multi-mind",
+      "outdated": "Gaat uit van een wekelijkse reviewvergadering; nu synchroniseert kennis automatisch en is er de wekelijkse Kennisreview. Vier lagen in plaats van drie.",
       "duur": "60 min, plus een gesprek met de eigenaren",
       "nodig": [
         "Een GitHub-organisatie met beheerrechten",
@@ -713,6 +741,7 @@
       ],
       "samenvatting": "Koppel je bronnen, stel de drie korte opdrachten in en dien kennisvoorstellen in vanuit je project, een losse chat of de terminal.",
       "artikel": "kennis-vanuit-elke-ai-tool",
+      "outdated": "",
       "duur": "15 min voor de inrichting",
       "nodig": [
         "Toegang tot de Multi-Mind en het gekozen project",
@@ -737,6 +766,7 @@
       ],
       "samenvatting": "Zet Claude Code, Claude, ChatGPT, Codex en Copilot zo klaar dat ze dezelfde gevalideerde kennis gebruiken, met Knowledge Pull aan het begin en Knowledge Push aan het eind.",
       "artikel": "een-waarheid-meerdere-ais",
+      "outdated": "Verwijst naar drie Minds en een lokale Personal Mind; er zijn nu vier lagen en de Personal Mind staat in een eigen privé GitHub-account.",
       "duur": "45 min",
       "nodig": [
         "Multi-Mind opgezet",
@@ -765,6 +795,7 @@
       ],
       "samenvatting": "Laat Claude Code de drie Minds bouwen: een kennisrepository met de Organizational Mind, een projectrepository met Project Mind en je lokale Personal Mind, via een branch en een review.",
       "artikel": "multi-mind-architectuur",
+      "outdated": "Bouwt drie Minds met een lokale Personal Mind; de opzet heeft nu vier lagen (met de Management Mind) en een Personal Mind in een eigen privé GitHub-account.",
       "duur": "60 min",
       "nodig": [
         "Een GitHub-organisatie",
@@ -789,6 +820,7 @@
       ],
       "samenvatting": "Haal de kennisrepository en je projectrepositories naar je eigen computer, zodat je er lokaal en met Claude Code in kunt werken.",
       "artikel": "github-als-verbindingslaag",
+      "outdated": "",
       "duur": "10 min",
       "nodig": [
         "Eigen GitHub-account",

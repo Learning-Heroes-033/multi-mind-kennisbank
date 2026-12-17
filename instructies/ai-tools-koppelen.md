@@ -6,6 +6,7 @@ samenvatting: Zet Claude Code, Claude, ChatGPT, Codex en Copilot zo klaar dat ze
 artikel: een-waarheid-meerdere-ais
 duur: 45 min
 nodig: Multi-Mind opgezet, Claude Code, Claude-account, ChatGPT-account (optioneel), Codex of GitHub Copilot (optioneel)
+outdated: Verwijst naar drie Minds en een lokale Personal Mind; er zijn nu vier lagen en de Personal Mind staat in een eigen privé GitHub-account.
 ---
 
 ## Leg de gedeelde instructies vast

@@ -6,6 +6,7 @@ samenvatting: Laat Claude Code de drie Minds bouwen: een kennisrepository met de
 artikel: multi-mind-architectuur
 duur: 60 min
 nodig: Een GitHub-organisatie, Claude Code, GitHub CLI, Een collega voor de review
+outdated: Bouwt drie Minds met een lokale Personal Mind; de opzet heeft nu vier lagen (met de Management Mind) en een Personal Mind in een eigen privé GitHub-account.
 ---
 
 ## Maak de kennisrepository

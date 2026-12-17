@@ -1058,6 +1058,10 @@ mark { background: var(--foam); color: var(--esp); border-radius: 4px; padding: 
   font-size: 11px; letter-spacing: .08em; line-height: 1.2; text-transform: uppercase; opacity: 1;
 }
 .instr-kicker > .mono { background: var(--esp); color: var(--foam); }
+.od-tag, .meta .od-tag, .deck-title .od-tag { display: inline-block; font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; background: #FFE3E3; color: #9B1C1C; border: 1px solid #F5B5B5; vertical-align: middle; }
+.od-banner { background: #FFF1F1; border: 1px solid #F5B5B5; color: #6B1414; border-radius: 14px; padding: 12px 16px; font-size: 15px; line-height: 1.5; margin: 12px 0; }
+.od-banner b { font-family: var(--f-mono); letter-spacing: .06em; margin-right: 6px; }
+.deck-bar .od-tag { margin-left: 8px; }
 @media (max-width: 960px) { .switch a.sw-migratie:not([aria-current]) { display: none; } }
 </style>
 </head>
@@ -1383,11 +1387,13 @@ const ICONS = {"git-github": "<circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"6\
       <div class="deck-grid">${decks.map(deckCardHtml).join('')}</div>${moreHtml}
     </section>`;
 
+  const odTag = x => x.outdated ? `<span class="od-tag" title="${esc(x.outdated)}">Outdated</span>` : '';
+  const odBanner = x => x.outdated ? `<p class="od-banner" role="note"><b>OUTDATED</b>${esc(x.outdated)} Gebruik dit niet als instructiebron tot het is bijgewerkt.</p>` : '';
   const deckCardHtml = d => `
     <a class="deck-card" href="#slides-${esc(d.slug)}">
       <span class="deck-stack" aria-hidden="true"><i></i><i></i><i><b>${String(d.slides).padStart(2, '0')}</b><span>slides</span></i></span>
       <span class="deck-txt">
-        <span class="meta mono"><span class="date">${when(d.datum, d.tijd)}</span><span>${d.slides} slides</span></span>
+        <span class="meta mono"><span class="date">${when(d.datum, d.tijd)}</span><span>${d.slides} slides</span>${odTag(d)}</span>
         <h3>${esc(d.titel)}</h3>
         <p>${esc(d.samenvatting)}</p>
         <span class="read">Bekijk de slides <span class="arrow" aria-hidden="true">&rarr;</span></span>
@@ -1406,7 +1412,7 @@ const ICONS = {"git-github": "<circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"6\
     const done = getDone(i.slug).filter(n => n >= 1 && n <= i.stappen).length;
     return `
     <a class="instr-card" href="#instructie-${esc(i.slug)}">
-      <span class="meta mono"><span class="date">${when(i.datum, i.tijd)}</span><span>${i.stappen} stappen</span>${i.duur ? `<span>${esc(i.duur)}</span>` : ''}</span>
+      <span class="meta mono"><span class="date">${when(i.datum, i.tijd)}</span><span>${i.stappen} stappen</span>${i.duur ? `<span>${esc(i.duur)}</span>` : ''}${odTag(i)}</span>
       <h3>${esc(i.titel)}</h3>
       <p>${esc(i.samenvatting)}</p>
       <span class="instr-meter" aria-hidden="true">${Array.from({ length: i.stappen }, (_, n) => `<i class="${n < done ? 'on' : ''}"></i>`).join('')}</span>
@@ -1420,7 +1426,7 @@ const ICONS = {"git-github": "<circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"6\
   const cardHtml = p => `
     <a class="card" href="#${esc(p.slug)}">
       <span class="card-top">${icon(p.themas[0])}<span class="go" aria-hidden="true">&rarr;</span></span>
-      <span class="meta mono"><span class="date">${when(p.datum, p.tijd)}</span><span>${esc(p.leestijd)} min</span></span>
+      <span class="meta mono"><span class="date">${when(p.datum, p.tijd)}</span><span>${esc(p.leestijd)} min</span>${odTag(p)}</span>
       <h3>${esc(p.titel)}</h3>
       <p>${esc(p.samenvatting)}</p>
       <div class="chips">${p.themas.map(s => tagHtml(s, false)).join('')}</div>
@@ -1454,6 +1460,7 @@ const ICONS = {"git-github": "<circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"6\
               <div class="art-main">
                 <div class="art-kicker"><span class="art-badge">${DOC_SVG}Artikel</span><span class="mono">${esc(p.leestijd)} min lezen</span></div>
                 <h1>${esc(p.titel)}</h1>
+                ${odBanner(p)}
                 <p class="lead">${esc(p.samenvatting)}</p>
                 <div class="chips">${p.themas.map(t => `<button class="tag" data-thema="${esc(t)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[t] || ''}</svg>${esc(themaNaam(t))}</button>`).join('')}</div>
               </div>
@@ -1877,7 +1884,7 @@ const ICONS = {"git-github": "<circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"6\
       <div class="read-progress" aria-hidden="true"><i></i></div>
       <div class="deck-bar"><div class="wrap">
         <a href="#overzicht" class="btn btn-sm"><span class="arrow l" aria-hidden="true">&larr;</span> Overzicht</a>
-        <span class="mono deck-title">${esc(d.titel)}</span>
+        <span class="mono deck-title">${esc(d.titel)}${odTag(d)}</span>
         ${viewToggleHtml()}<details class="deck-menu" hidden><summary class="btn btn-sm">Hoofdstukken</summary><div class="deck-menu-list"></div></details>
         <span class="mono deck-count" aria-live="polite"><b>01</b> / ${String(d.slides).padStart(2, '0')}</span>
       </div></div>
@@ -2066,6 +2073,7 @@ const ICONS = {"git-github": "<circle cx=\"6\" cy=\"5\" r=\"2\"/><circle cx=\"6\
               <div class="instr-main">
                 <div class="instr-kicker"><span class="instr-badge">${CLIP_SVG}Instructie</span><span class="mono">Handleiding · stap voor stap</span></div>
                 <h1>${esc(ins.titel)}</h1>
+                ${odBanner(ins)}
                 <p class="lead">${esc(ins.samenvatting)}</p>
                 <div class="chips">${ins.themas.map(t => `<button class="tag" data-thema="${esc(t)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[t] || ''}</svg>${esc(themaNaam(t))}</button>`).join('')}</div>
               </div>

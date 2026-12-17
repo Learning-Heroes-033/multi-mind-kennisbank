@@ -7,6 +7,7 @@ artikel: rollen-in-de-multi-mind
 duur: 2 weken per team, waarvan 2 uur samen
 nodig: Een werkende kennisronde in het pilotteam, Strenge of gemiddelde toegang ingericht, Een ambassadeur per team, Claude Code, GitHub CLI
 tools: github
+outdated: Verwijst naar de wekelijkse reviewvergadering, die is vervangen door automatische synchronisatie en de wekelijkse Kennisreview.
 ---
 
 ## Kies het volgende team en een ambassadeur
