@@ -37,7 +37,7 @@ cd ~/kennis/multi-mind && git switch main && git pull --ff-only
 ls organization-mind/tooling/claude-code/
 ```
 
-- Je ziet onder meer `install.sh`, `hooks/` en `skills/`. Ontbreekt de map, kopieer hem dan uit de starterset (`shareable/starter/multi-mind/organization-mind/tooling/`) via een PR.
+- Je ziet onder meer `install.sh`, `hooks/` en `skills/`. Ontbreekt de map, kopieer hem dan uit de starterset (`starter/multi-mind/organization-mind/tooling/`) via een PR.
 
 ## Doe een proefrun
 

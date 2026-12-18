@@ -325,12 +325,22 @@ def write_starter() -> None:
         print(f"{js.name} geschreven: {len(data)} bestand(en)")
 
 
-def write_roadmap() -> None:
-    """Leidt roadmap-data.js (alleen Learning Heroes: klein team, gemiddelde toegang) af van ../ai-roadmap/roadmap-data.js.
+THEMA_KLEUREN = {
+    "#2A1D17": "var(--esp)", "#E4572E": "var(--accent)", "#C99A4B": "var(--label-goud)",
+    "#7A8F5A": "var(--label-groen)", "#8A7262": "var(--esp-shadow)",
+}
+# Waar de prompts van de roadmap de instructies ophalen: de openbare kennisbank van Learning Heroes.
+PROMPT_BRON = "https://raw.githubusercontent.com/learning-heroes-033/multi-mind-kennisbank/main/"
 
-    Bewerk de inhoud in ../ai-roadmap/roadmap-data.js, niet hier. Links naar de interne research vallen weg.
+
+def write_roadmap() -> None:
+    """Leidt roadmap-data.js (alleen Learning Heroes: klein team, gemiddelde toegang) af van ai-roadmap/roadmap-data.js
+    in de hackathonrepo (../../ai-roadmap vanuit shared/learning-heroes).
+
+    Bewerk de inhoud daar, niet hier. Links naar de interne research vallen weg. In de export naar de
+    kennisbankrepo ontbreekt die map; dan blijft de bestaande roadmap-data.js staan.
     """
-    bron = ROOT.parent / "ai-roadmap" / "roadmap-data.js"
+    bron = ROOT.parent.parent / "ai-roadmap" / "roadmap-data.js"
     if not bron.exists():
         return
     s = bron.read_text(encoding="utf-8")
@@ -371,7 +381,10 @@ def write_roadmap() -> None:
         x["nodig"] = [n for n in x.get("nodig", []) if n in zichtbaar]
     d["stappen"] = stappen
     d["voorbeeldVoortgang"] = {k: v for k, v in d.get("voorbeeldVoortgang", {}).items() if k == combo}
-    kop = "/* Afgeleid van ../ai-roadmap/roadmap-data.js door build.py: alleen Learning Heroes (klein team, gemiddelde toegang). Niet met de hand bewerken. */\n"
+    d["promptBron"] = PROMPT_BRON
+    for t in d.get("thema", {}).values():
+        t["kleur"] = THEMA_KLEUREN.get(t.get("kleur", "").upper(), t.get("kleur", ""))
+    kop = "/* Afgeleid van ai-roadmap/roadmap-data.js door build.py: alleen Learning Heroes (klein team, gemiddelde toegang). Niet met de hand bewerken. */\n"
     (ROOT / "roadmap-data.js").write_text(kop + "window.ROADMAP = " + json.dumps(d, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
     print(f"roadmap-data.js geschreven: {len(stappen)} stap(pen) voor Learning Heroes")
 
