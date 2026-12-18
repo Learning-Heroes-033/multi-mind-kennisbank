@@ -1,26 +1,26 @@
-/* Afgeleid van ../ai-roadmap/roadmap-data.js door build.py: alleen Learning Heroes (klein team, gemiddelde toegang). Niet met de hand bewerken. */
+/* Afgeleid van ai-roadmap/roadmap-data.js door build.py: alleen Learning Heroes (klein team, gemiddelde toegang). Niet met de hand bewerken. */
 window.ROADMAP = {
   "promptBron": "https://raw.githubusercontent.com/learning-heroes-033/multi-mind-kennisbank/main/",
   "thema": {
     "git": {
       "titel": "Git en GitHub",
-      "kleur": "#230E47"
+      "kleur": "var(--esp)"
     },
     "agent": {
       "titel": "Agentic coding tools",
-      "kleur": "#8B00FD"
+      "kleur": "var(--accent)"
     },
     "context": {
       "titel": "Context engineering",
-      "kleur": "#C99A4B"
+      "kleur": "var(--label-goud)"
     },
     "mcp": {
       "titel": "MCP, skills en hooks",
-      "kleur": "#7A8F5A"
+      "kleur": "var(--label-groen)"
     },
     "team": {
       "titel": "Samenwerken in een team",
-      "kleur": "#776A90"
+      "kleur": "var(--esp-shadow)"
     }
   },
   "grootte": {

@@ -25,7 +25,7 @@ Kies eerst de map waarin je kennisrepositories komen. `~/kennis` is de standaard
 KENNIS=~/kennis
 mkdir -p "$KENNIS" && cd "$KENNIS"
 git clone --depth 1 --filter=blob:none --sparse https://github.com/learning-heroes-033/multi-mind-kennisbank.git multi-mind-starter
-cd multi-mind-starter && git sparse-checkout set shareable/starter
+cd multi-mind-starter && git sparse-checkout set starter
 ```
 
 Kopieer daarna naar je eigen lege repository, inclusief de verborgen map `.github`. Doe dit in hetzelfde Terminal-venster, zodat `$KENNIS` nog bekend is:
@@ -33,7 +33,7 @@ Kopieer daarna naar je eigen lege repository, inclusief de verborgen map `.githu
 ```bash
 cd "$KENNIS"
 gh repo clone <organisatie>/multi-mind
-cp -R multi-mind-starter/shareable/starter/multi-mind/. multi-mind/
+cp -R multi-mind-starter/starter/multi-mind/. multi-mind/
 ```
 
 Gebruik je de kennisflow voor Claude Code, geef dezelfde map dan mee aan het installatiescript: `install.sh --root "$KENNIS"`. Verplaats je de map later, draai het script dan opnieuw met de nieuwe map.
